@@ -7,7 +7,7 @@ Remember that some external libraries are not distributed in `FFmpegKit` binary 
 | [FFmpeg](https://github.com/tanersener/FFmpeg) | **v4.4-dev-3015** | v4.4-dev-3015 | v4.4-dev-3015 |
 | [chromaprint](https://github.com/tanersener/chromaprint) | - | v1.5.0 | v1.5.0 |
 | [cpu-features](https://github.com/tanersener/cpu_features) | **v0.6.0** | v0.6.0 | v0.6.0 |
-| [dav1d](https://code.videolan.org/videolan/dav1d) | **v0.8.1** | v0.8.1 | v0.8.1 |
+| [dav1d](https://github.com/tanersener/dav1d) | **v0.8.1** | v0.8.1 | v0.8.2 |
 | [expat](https://github.com/tanersener/libexpat) | **v2.2.10** | v2.2.10 | v2.2.10 |
 | [fontconfig](https://github.com/tanersener/fontconfig) | **v2.13.93** | v2.13.93 | v2.13.93 |
 | [freetype](https://github.com/tanersener/freetype2) | v2.10.2 | v2.10.2 | v2.10.2 |
