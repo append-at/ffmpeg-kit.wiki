@@ -1,6 +1,7 @@
 All notable changes to this project will be documented in this file.
 
 ## [development](https://github.com/tanersener/ffmpeg-kit/tree/development)
+- Uses the new version of `dav1d`
 
 ## [v4.4](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.4) - 03-03-2021
 - Includes `FFmpeg v4.4-dev-3015`
@@ -19,7 +20,18 @@ All notable changes to this project will be documented in this file.
 - Drops support for `wavpack` external library and adds support for `dav1d`
 - Builds `libass` with `harfbuzz`
 - Uses the new versions of `cpu_features`, `expat`, `fontconfig`, `fribidi`, `libass`, `libjpeg-turbo`, `libsndfile`, `libvpx`, `nettle` and `x264`
-
+- Fixes `FFmpegKit` issues [#1](https://github.com/tanersener/ffmpeg-kit/issues/1),
+[#2](https://github.com/tanersener/ffmpeg-kit/issues/2) and 
+[#5](https://github.com/tanersener/ffmpeg-kit/issues/5)
+- Fixes `MobileFFmpeg` issues [#499](https://github.com/tanersener/mobile-ffmpeg/issues/499),
+[#516](https://github.com/tanersener/mobile-ffmpeg/issues/516),
+[#520](https://github.com/tanersener/mobile-ffmpeg/issues/520),
+[#597](https://github.com/tanersener/mobile-ffmpeg/issues/597),
+[#618](https://github.com/tanersener/mobile-ffmpeg/issues/618),
+[#634](https://github.com/tanersener/mobile-ffmpeg/issues/634),
+[#637](https://github.com/tanersener/mobile-ffmpeg/issues/637),
+[#671](https://github.com/tanersener/mobile-ffmpeg/issues/671),
+[#674](https://github.com/tanersener/mobile-ffmpeg/issues/674)
 
 ## [v4.4.LTS](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.4.LTS) - 03-03-2021
 Long Term Support packages for FFmpegKit v4.4. **Supports the following device specifications**
