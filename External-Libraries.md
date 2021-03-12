@@ -2,8 +2,8 @@ This project generates binaries for `FFmpegKit`, `FFmpeg` and the following exte
 
 ### External Libraries
 
-These libraries are supported by `FFmpeg` and needs to be compiled before `FFmpeg`, when enabled.
-Below you can see the dependencies between them. Their versions can be found in the [Versions](https://github.com/tanersener/ffmpeg-kit/wiki/Versions) page.
+These libraries are supported by `FFmpeg` and needs to be compiled before `FFmpeg` when enabled.
+Below you can see the list of external libraries supported by `FFmpegKit` and supplementary libraries they depend on.
 
 - chromaprint
 - dav1d
