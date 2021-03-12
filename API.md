@@ -1,6 +1,7 @@
 Use sidebar to navigate to the API documentation. 
 
-Note that:
-- `Android` API is a `Java` API
-- `Android` Native API is a `C` API
-- `iOS` / `macOS` / `tvOS` API is both `C` and `Objective-C` API
+**Android API** is the `Java` API that comes with `FFmpegKit` `Android` library
+
+**Android Native API** is the `C` API used internally by the `Android` API
+
+**iOS / macOS / tvOS API** is `FFmpegKit` `Objective-C` API that comes in each platform library with references to the `C` API used internally
