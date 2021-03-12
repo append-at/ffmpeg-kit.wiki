@@ -11,11 +11,11 @@ All notable changes to this project will be documented in this file.
 - Implements the `Session` concept. Creates a new session for each command execution. A session can be used to access all information about the execution
 - Replaces delegates with blocks on `Objective-C` API
 - Supports concurrent execution of `FFprobe` commands
-- Helper methods to transform `Storage Access Framework (SAF)` Uris into paths that can be used within `FFmpegKit`
+- Adds helper methods to transform `Storage Access Framework (SAF)` Uris into paths that can be used within `FFmpegKit`
 - Stops using the deprecated `AsyncTask` classes on `Android`
 - Adds session specific `log` and `statistics` callbacks
 - Implements session history
-- Global or session specific log redirection strategy
+- Supports global or session specific log redirection strategies
 - Defines global `execute` callback for async operations
 - Drops support for `wavpack` external library and adds support for `dav1d`
 - Builds `libass` with `harfbuzz`
