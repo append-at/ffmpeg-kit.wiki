@@ -15,7 +15,7 @@ All notable changes to this project will be documented in this file.
 - Stops using the deprecated `AsyncTask` classes on `Android`
 - Adds session specific `log` and `statistics` callbacks
 - Implements session history
-- Supports global or session specific log redirection strategies
+- Supports global and session specific log redirection strategies
 - Defines global `execute` callback for async operations
 - Drops support for `wavpack` external library and adds support for `dav1d`
 - Builds `libass` with `harfbuzz`
