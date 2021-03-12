@@ -4,7 +4,7 @@
 
 - LTS releases are customized to support a wider range of devices. They are built using older API/SDK versions, so some features are not available on them.
 
-This table shows the differences between two variants.
+This table shows the differences between the two variants.
 
 |        | Main Release | LTS Release |
 | :----: | :----: | :----: |
