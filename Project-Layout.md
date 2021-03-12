@@ -43,20 +43,20 @@ file.
 - `docs` folder contains documentation files and digital assets.
 
 - `scripts` directory includes all scripts called by the top-level build scripts.
-    - Scripts responsible for cross-compiling external libraries can be found under `android` and `apple` folders respectively
+    - Scripts responsible for cross-compiling external libraries are grouped according to the platform name; they can be found under the `android` and `apple` folders respectively
     - `function` scripts contain platform specific bash functions
     - `main` scripts are responsible for building an architecture for a platform
     - `run` scripts execute cross compilation scripts under `android` and `apple` folders
     - `source.sh` contains external library repository urls and their versions  
     - `variable.sh` includes common variables used by all platforms
 
-- `src` directory is empty by default. The source code of enabled external libraries is downloaded into this directory during the build process. 
+- `src` directory is empty by default. The source code of enabled external libraries is downloaded into this directory by the top level build scripts.
 
 - `tools` directory includes patch files and release scripts.
 
 - A temporary folder named `.tmp` is created at the beginning to save temporary files needed by the scripts, e.g. `gas-preprocessor.pl`, `gnu-config` project.
 
-- After the compilation, all compiled objects (libraries, universal binaries, frameworks, xcframeworks, android archives, etc.) are generated under `prebuilt` directory.
+- After the compilation, all compiled objects (libraries, universal binaries, frameworks, xcframeworks, android archives, etc.) are created under the `prebuilt` directory.
     - `Android` archive (.aar file) for `Main` builds is located under the `bundle-android-aar` folder
     - `Android` archive (.aar file) for `LTS` builds is located under the `bundle-android-aar-lts` folder
     - `iOS` `xcframeworks` for `Main` builds are located under the `bundle-apple-xcframework-ios` folder
