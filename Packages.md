@@ -1,6 +1,6 @@
 `FFmpegKit` publishes eight different binary packages for each platform. 
 
-Below you can see which external libraries and system libraries/frameworks are enabled in each of them.
+Below you can see which external libraries and system libraries/frameworks are enabled in each package.
 
 <table>
 <thead>
