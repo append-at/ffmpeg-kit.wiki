@@ -17,7 +17,6 @@
      -  [[Unity|Using-FFmpegKit-in-Unity]]
      -  [[Android|Android]]
         - [[C++ Dependency|Android-cpp-dependency]]
-
   -  [[External Libraries|External-Libraries]]
   -  [[Patents|Patents]]
   -  [[License|License]]
