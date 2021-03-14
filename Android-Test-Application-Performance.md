@@ -19,17 +19,17 @@
 <tr>
 <td align="center" rowspan="2"><sup>4.4</sup></td>
 <td align="center"><sup>arm-v7a-neon</sup></td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
+<td align="center"><sup>15919</sup></td>
+<td align="center"><sup>13418</sup></td>
+<td align="center"><sup>16626</sup></td>
+<td align="center"><sup>31847</sup></td>
+<td align="center"><sup>26585</sup></td>
+<td align="center"><sup>29183</sup></td>
+<td align="center"><sup>79351</sup></td>
+<td align="center"><sup>~</sup></td>
+<td align="center"><sup>15354</sup></td>
+<td align="center"><sup>39405</sup></td>
+<td align="center"><sup>26118</sup></td>
 </tr>
 <tr>
 <td align="center"><sup>arm64</sup></td>
@@ -48,17 +48,17 @@
 <tr>
 <td align="center" rowspan="2"><sup>4.4.LTS</sup></td>
 <td align="center"><sup>arm-v7a-neon</sup></td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
+<td align="center"><sup>16205</sup></td>
+<td align="center"><sup>13966</sup></td>
+<td align="center"><sup>16105</sup></td>
+<td align="center"><sup>34699</sup></td>
+<td align="center"><sup>27831</sup></td>
+<td align="center"><sup>28975</sup></td>
+<td align="center"><sup>79477</sup></td>
+<td align="center"><sup>~</sup></td>
+<td align="center"><sup>15747</sup></td>
+<td align="center"><sup>41308</sup></td>
+<td align="center"><sup>25797</sup></td>
 </tr>
 <tr>
 <td align="center"><sup>arm64</sup></td>
