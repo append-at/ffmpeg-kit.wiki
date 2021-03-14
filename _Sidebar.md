@@ -20,6 +20,7 @@
         - [[C++ Dependency|Android-cpp-dependency]]
         - [[Storage Access Framework|Storage-Access-Framework]]
         - [[Test Application|Android-Test-Application]]
+           - [[Statistics|Android-Test-Application-Statistics]]
         - [[API Level|API-Level]]
         - [[NDK Compatibility|NDK-Compatibility]]
      -  [[iOS|iOS]]
