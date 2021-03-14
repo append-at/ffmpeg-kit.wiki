@@ -1,3 +1,7 @@
+The following table shows how much time, in milliseconds, it takes to run video encoding tests in the `video` tab of the `Android` test application.
+
+Note that these durations are listed to compare the performance of different `FFmpegKit` releases only. They do not guarantee that you will get the same performance on all devices using the same `ABI`/`architecture`.
+
 <table>
 <thead>
 <tr>
