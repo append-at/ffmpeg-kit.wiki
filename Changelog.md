@@ -1,7 +1,7 @@
 All notable changes to this project will be documented in this file.
 
 ## [development](https://github.com/tanersener/ffmpeg-kit/tree/development)
-- Uses the new version of `dav1d`
+- Uses the new version of `dav1d`, `ffmpeg`
 
 ## [v4.4](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.4) - 03-03-2021
 - Includes `FFmpeg v4.4-dev-3015`
