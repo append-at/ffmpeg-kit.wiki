@@ -1,0 +1,38 @@
+The recommended method to install `ffmpeg-kit` in a `tvOS` project is to use `Cocoapods`.
+Adding `ffmpeg-kit` dependency to the project's `Podfile` and running `pod install` is enough to complete the installation.
+`Cocoapods` will download necessary libraries and update the project files for you.
+
+If `Cocoapods` is not available, or you don't want to use `Cocoapods` in your project, you can install `tvOS` frameworks
+using instructions below.
+
+<br/>
+
+**1.** Download a `tvOS` framework package from [Releases](https://github.com/tanersener/ffmpeg-kit/releases) page.
+
+- Note that `Main` releases publish `xcframework` packages and `LTS` releases publish `framework` packages
+
+- `tvOS` framework releases are files that include `-tvos-` in their name, e.g., `ffmpeg-kit-min-4.4-tvos-xcframework.zip`
+<p>
+<br/>
+
+**2.** Extract the zip package to a temporary location and copy all frameworks (directories with `.xcframework` or `.framework` extension) into your project folder.
+
+<img src="https://github.com/tanersener/ffmpeg-kit/blob/development/docs/assets/tvos-framework/finder.png" width="478">
+<p>
+<br/>
+
+**3.** Open your project in `Xcode` and drag & drop all frameworks from Finder's project folder into your project window inside `Xcode`.
+- Make sure that `Framework Search Path` for `PROJECT_DIR` is set to `recursive` in `Xcode`
+- Validate that `ffmpeg-kit` frameworks listed under `General` -> `Frameworks, Libraries and Embedded Content` are not marked as `Embed & Sign`. The correct setting for them is `Do Not Embed`
+
+<img src="https://github.com/tanersener/ffmpeg-kit/blob/development/docs/assets/ios-framework/project.png" width="280">
+<p>
+<br/>
+
+**4.** Add `libbz2`, `libc++`, `libiconv`, `libz`, `VideoToolbox`<sup>1</sup> and `Accelerate`<sup>2</sup> system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section.
+
+<sup>1</sup> - Required by `Main` releases
+
+<sup>2</sup> - Required when `rubberband` is enabled
+
+<img src="https://github.com/tanersener/ffmpeg-kit/blob/development/docs/assets/tvos-framework/system.png" width="402">
