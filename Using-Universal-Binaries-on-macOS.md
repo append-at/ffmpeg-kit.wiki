@@ -44,7 +44,7 @@
 <p>
 <br/>
 
-**8.** Add `libbz2`, `libc++`, `libiconv`, `libz`, `AudioToolbox`, `AVKit`, `CoreAudio`, `CoreImage`, `CoreMotion`<sup>1</sup>, `OpenCL`, `VideoToolbox` and `Accelerate`<sup>2</sup> system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section.
+**8.** Add `libbz2`, `libc++`, `libiconv`, `libz`, `AudioToolbox`, `AVKit`, `CoreAudio`, `CoreImage`, `CoreMedia`<sup>1</sup>, `OpenCL`, `VideoToolbox` and `Accelerate`<sup>2</sup> system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section.
 
 <sup>1</sup> - Required by `full` and `full-gpl` packages
 
