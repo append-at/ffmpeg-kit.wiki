@@ -10,10 +10,10 @@ cmake gcc gperf texinfo yasm nasm bison autogen wget autopoint meson ninja
 
 - **autogen** required for libsndfile
 - **bison** > 2.4, **wget**, **autopoint** required for gnutls
-- **cmake v3.9.x or later** required by libwebp and x265
+- **cmake** > 3.9 required by libwebp and x265
 - **gcc** required by freetype and fribidi
 - **gperf** required by fontconfig
-- **meson**, **ninja** for dav1d
+- **meson** > 0.47, **ninja** for dav1d
 - **nasm** required for x264 on x86 and x86-64 platforms
 - **texinfo** required by gmp on some platforms
 - **yasm** required for libvpx and x265 on some platforms
