@@ -68,3 +68,6 @@
   -  [[Patents|Patents]]
   -  [[License|License]]
         -  [[Summary|License-Summary]]
+        -  [[LGPL v3.0|License-LGPL-v3.0]]
+        -  [[GPL v3.0|License-GPL-v3.0]]
+        -  [[Using FFmpegKit in Commercial Applications|Using-FFmpegKit-in-Commercial-Applications]]
