@@ -2,6 +2,14 @@
 When the details are analyzed it is seen that compilation fails due to not-existing cpu specific instructions.
 When the top level script is run again the error disappears. I guess somehow cleaning the previous architecture build fails and this breaks the new compilation for that library. It wasn't possible to find the exact cause of this issue since it happens rarely and disappears on the next run.
 
+- The latest versions of `gnutls` depend on `bison` > 2.4. If there is an older `bison` version found then the build fails with the following error. Make sure that your `bison` version is bigger than `2.4` and restart the build.
+
+```
+ CC       parse-datetime.lo
+ clang: error: no such file or directory: 'parse-datetime.c'
+ clang: error: no input files
+```
+
 - Some libraries, like `xvidcore` below, may fail when performing an I/O operation during compile. It is a race condition and occurs because build scripts do not support parallel execution well. Rebuild that library and error will be gone. 
 ```
   A: utils/x86_asm/mem_transfer_mmx.asm
