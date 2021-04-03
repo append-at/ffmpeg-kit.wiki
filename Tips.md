@@ -41,4 +41,8 @@ You can overcome this behaviour by registering the fonts under a directory using
 
 #### 5. Using System Fonts on Android
 
-System fonts on `Android` are stored under the `/system/fonts` folder. You can use those fonts in your `ffmpeg` commands by registering `/system/fonts` as a font directory by calling the `FFmpegKitConfig.setFontDirectory` method.
+System fonts on `Android` are stored under the `/system/fonts` folder. You can use those fonts in your `ffmpeg` commands by registering `/system/fonts` as a font directory via the `FFmpegKitConfig.setFontDirectory` method.
+
+#### 6. Using System Fonts on Apple Platforms
+
+System fonts on `Apple` platforms are stored under the `/System/Library/Fonts` and/or `/System/Library/Fonts/Cache` folders. You can use those fonts in your `ffmpeg` commands by registering `/System/Library/Fonts` as a font directory via the `[FFmpegKitConfig setFontDirectory]` method.
