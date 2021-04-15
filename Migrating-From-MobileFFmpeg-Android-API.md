@@ -1,4 +1,4 @@
-The following table shows how `MobileFFmpeg` API methods can be mapped to `FFmpegKit`. 
+The following table shows how `MobileFFmpeg` API methods can be migrated to `FFmpegKit`. 
 
 Please note that `FFmpegKit` provides additional methods for the same `MobileFFmpeg` function.
 
