@@ -130,7 +130,7 @@ Please note that `FFmpegKit` provides additional methods for the same `MobileFFm
 <td align="center">getLastReceivedStatistics</td>
 <td align="center"><sup>getLastSession<br/>getLastCompletedSession/<sup></td>
 <td align="center"></td>
-<td align="center">getLastReceivedStatistics<br/>getStatistics<br/>getAllStatistics</td>
+<td align="center"><sup>getLastReceivedStatistics</sup><br/>getStatistics<br/>getAllStatistics</td>
 </tr>
 <tr>
 <td align="center">resetStatistics</td>
@@ -164,7 +164,7 @@ Please note that `FFmpegKit` provides additional methods for the same `MobileFFm
 </tr>
 <tr>
 <td align="center">registerNewFFmpegPipe</td>
-<td align="center"><sup>registerNewFFmpegPipe</sup></td>
+<td align="center">registerNewFFmpegPipe</td>
 <td align="center"></td>
 <td align="center"></td>
 </tr>
@@ -176,7 +176,7 @@ Please note that `FFmpegKit` provides additional methods for the same `MobileFFm
 </tr>
 <tr>
 <td align="center">getSupportedCameraIds</td>
-<td align="center"><sup>getSupportedCameraIds</sup></td>
+<td align="center">getSupportedCameraIds</td>
 <td align="center"></td>
 <td align="center"></td>
 </tr>
