@@ -64,11 +64,11 @@ Please note that `FFmpegKit` provides additional methods for the same `MobileFFm
 <tr>
 <td align="center">getMediaInformation</td>
 <td align="center">getMediaInformation<br/>getMediaInformationAsync</td>
-<td align="center">getMediaInformationExecute<br/>asyncGetMediaInformationExecute</td>
+<td align="center"><sup>getMediaInformationExecute<br/>asyncGetMediaInformationExecute</sup></td>
 </tr>
 <tr>
-<td align="center">getMediaInformationFromCommand</td>
-<td align="center">getMediaInformationFromCommand<br/>getMediaInformationFromCommandAsync</td>
+<td align="center"><sup>getMediaInformationFromCommand</sup></td>
+<td align="center"><sup>getMediaInformationFromCommand<br/>getMediaInformationFromCommandAsync</sup></td>
 <td align="center"></td>
 </tr>
 <tr>
