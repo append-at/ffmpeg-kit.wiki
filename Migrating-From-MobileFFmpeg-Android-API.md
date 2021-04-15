@@ -140,7 +140,7 @@ Please note that `FFmpegKit` provides additional methods for the same `MobileFFm
 </tr>
 <tr>
 <td align="center">setFontconfigConfigurationPath</td>
-<td align="center">setFontconfigConfigurationPath</td>
+<td align="center"><sup>setFontconfigConfigurationPath</sup></td>
 <td align="center"></td>
 <td align="center"></td>
 </tr>
