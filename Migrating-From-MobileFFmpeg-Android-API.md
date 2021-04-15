@@ -77,3 +77,161 @@ Please note that `FFmpegKit` provides additional methods for the same `MobileFFm
 <td align="center">getSessions<br/>getSession<br/>getSessionsByState</td>
 </tr>
 </tbody>
+
+<table>
+<thead>
+<tr>
+<th align="center"></th>
+<th align="center"></th>
+<th align="center">FFmpegKitConfig</th>
+<th align="center">Session</th>
+<th align="center">FFmpegSession</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center" rowspan="24">Config</td>
+<td align="center">enableRedirection</td>
+<td align="center">enableRedirection</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">disableRedirection</td>
+<td align="center">disableRedirection</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">getLogLevel</td>
+<td align="center">getLogLevel</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">setLogLevel</td>
+<td align="center">setLogLevel</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">enableLogCallback</td>
+<td align="center">enableLogCallback</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">enableStatisticsCallback</td>
+<td align="center">enableLogCallback</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">getLastReceivedStatistics</td>
+<td align="center">getLastSession<br/>getLastCompletedSession</td>
+<td align="center"></td>
+<td align="center">getLastReceivedStatistics<br/>getStatistics<br/>getAllStatistics</td>
+</tr>
+<tr>
+<td align="center">resetStatistics</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">setFontconfigConfigurationPath</td>
+<td align="center">setFontconfigConfigurationPath</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">setFontDirectory</td>
+<td align="center">setFontDirectory<br/>setFontDirectoryList</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">getPackageName</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">getExternalLibraries</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">registerNewFFmpegPipe</td>
+<td align="center">registerNewFFmpegPipe</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">closeFFmpegPipe</td>
+<td align="center">closeFFmpegPipe</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">getSupportedCameraIds</td>
+<td align="center">getSupportedCameraIds</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">getFFmpegVersion</td>
+<td align="center">getFFmpegVersion</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">getVersion</td>
+<td align="center">getVersion</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">isLTSBuild</td>
+<td align="center">isLTSBuild</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">getBuildDate</td>
+<td align="center">getBuildDate</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">getLastReturnCode</td>
+<td align="center">getLastSession<br/>getLastCompletedSession</td>
+<td align="center">getReturnCode</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">getLastCommandOutput</td>
+<td align="center">getLastSession<br/>getLastCompletedSession</td>
+<td align="center">getOutput<br/>getLogs<br/>getAllLogsAsString</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">printLastCommandOutput</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">setEnvironmentVariable</td>
+<td align="center">setEnvironmentVariable</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">ignoreSignal</td>
+<td align="center">ignoreSignal</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+</tbody>
