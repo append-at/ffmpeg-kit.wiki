@@ -128,7 +128,7 @@ Please note that `FFmpegKit` provides additional methods for the same `MobileFFm
 </tr>
 <tr>
 <td align="center">getLastReceivedStatistics</td>
-<td align="center">getLastSession<br/>getLastCompletedSession</td>
+<td align="center"><sup>getLastSession<br/>getLastCompletedSession/<sup></td>
 <td align="center"></td>
 <td align="center">getLastReceivedStatistics<br/>getStatistics<br/>getAllStatistics</td>
 </tr>
@@ -206,13 +206,13 @@ Please note that `FFmpegKit` provides additional methods for the same `MobileFFm
 </tr>
 <tr>
 <td align="center">getLastReturnCode</td>
-<td align="center">getLastSession<br/>getLastCompletedSession</td>
+<td align="center"><sup>getLastSession<br/>getLastCompletedSession/<sup></td>
 <td align="center">getReturnCode</td>
 <td align="center"></td>
 </tr>
 <tr>
 <td align="center">getLastCommandOutput</td>
-<td align="center">getLastSession<br/>getLastCompletedSession</td>
+<td align="center"><sup>getLastSession<br/>getLastCompletedSession/<sup></td>
 <td align="center">getOutput<br/>getLogs<br/>getAllLogsAsString</td>
 <td align="center"></td>
 </tr>
