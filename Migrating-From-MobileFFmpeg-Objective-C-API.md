@@ -6,10 +6,10 @@ Please note that `FFmpegKit` provides additional methods for the same `MobileFFm
 
 |        | FFmpegKit | FFmpegKitConfig | Session |
 | :----: | :----: | :----: | :----: |
-| execute | execute | ffmpegExecute |
-| executeAsync | executeAsync | asyncFFmpegExecute |
-| executeWithArguments | executeWithArguments | ffmpegExecute |
-| executeWithArgumentsAsync | executeWithArgumentsAsync | asyncFFmpegExecute |
+| execute | execute | ffmpegExecute | |
+| executeAsync | executeAsync | asyncFFmpegExecute | |
+| executeWithArguments | executeWithArguments | ffmpegExecute | | 
+| executeWithArgumentsAsync | executeWithArgumentsAsync | asyncFFmpegExecute | |
 | cancel | cancel | | cancel |
 | parseArguments | parseArguments | |
 | argumentsToString | argumentsToString | |
@@ -19,13 +19,10 @@ Please note that `FFmpegKit` provides additional methods for the same `MobileFFm
 
 |        | FFprobeKit | FFmpegKitConfig |
 | :----: | :----: | :----: |
-| execute | execute | |
-| executeAsync | executeAsync | |
-| executeWithArguments | executeWithArguments | |
-| executeWithArgumentsAsync | executeWithArgumentsAsync | |
+| execute | execute<br/>executeAsync | ffprobeExecute |
+| executeWithArguments | executeWithArguments<br/>executeWithArgumentsAsync | asyncFFprobeExecute |
 | getMediaInformation | getMediaInformation<br/>getMediaInformationAsync | getMediaInformationExecute<br/>asyncGetMediaInformationExecute |
 | getMediaInformationFromCommand | <sup>getMediaInformationFromCommand<br/>getMediaInformationFromCommandAsync</sup> | |
-| listExecutions | listSessions | getSessions<br/>getSession<br/>getSessionsByState |
 
 <h3>3. MobileFFmpegConfig</h3>
 
