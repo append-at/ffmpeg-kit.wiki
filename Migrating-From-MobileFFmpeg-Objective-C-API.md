@@ -26,29 +26,26 @@ Please note that `FFmpegKit` provides additional methods for the same `MobileFFm
 
 <h3>3. MobileFFmpegConfig</h3>
 
-|        | FFmpegKitConfig | Session | FFmpegSession |
-| :----: | :----: | :----: | :----: |
+|        | FFmpegKitConfig | Session | FFmpegSession | Packages |
+| :----: | :----: | :----: | :----: | :----: |
 | enableRedirection | enableRedirection |  |  |
 | disableRedirection | disableRedirection |  |  |
 | getLogLevel | getLogLevel |  |  |
 | setLogLevel | setLogLevel |  |  |
-| enableLogCallback | enableLogCallback |  |  |
-| enableStatisticsCallback | enableStatisticsCallback |  |  |
+| logLevelToString | logLevelToString | |
+| setLogDelegate | enableLogCallback |  |  |
+| setStatisticsDelegate | enableStatisticsCallback |  |  |
 | getLastReceivedStatistics | getLastSession<br/>getLastCompletedSession |  | getLastReceivedStatistics<br/>getStatistics<br/>getAllStatistics |
 | resetStatistics |  |  |  |
 | setFontconfigConfigurationPath | setFontconfigConfigurationPath |  |  |
 | setFontDirectory | setFontDirectory<br/>setFontDirectoryList |  |  |
-| getPackageName |  |  |  |
-| getExternalLibraries |  |  |  |
+| getPackageName |  |  |  | getPackageName |
+| getExternalLibraries |  |  |  | getExternalLibraries |
 | registerNewFFmpegPipe | registerNewFFmpegPipe |  |  |
 | closeFFmpegPipe | closeFFmpegPipe |  |  |
-| getSupportedCameraIds | getSupportedCameraIds |  |  |
 | getFFmpegVersion | getFFmpegVersion |  |  |
 | getVersion | getVersion |  |  |
-| isLTSBuild | isLTSBuild |  |  |
 | getBuildDate | getBuildDate |  |  |
 | getLastReturnCode | getLastSession<br/>getLastCompletedSession | getReturnCode |  |
 | getLastCommandOutput | getLastSession<br/>getLastCompletedSession | getOutput<br/>getLogs<br/>getAllLogsAsString |  |
-| printLastCommandOutput |  |  |  |
-| setEnvironmentVariable | setEnvironmentVariable |  |  |
 | ignoreSignal | ignoreSignal |  |  |
