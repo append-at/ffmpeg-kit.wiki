@@ -2,6 +2,6 @@
 
 Pages under this section show how `MobileFFmpeg` API methods can be migrated to `FFmpegKit`.
 
-1. [Android API](Migrating-From-MobileFFmpeg-Objective-C-API)
+1. [Android API](Migrating-From-MobileFFmpeg-Android-API)
 
-2. [iOS / tvOS API](Migrating-From-MobileFFmpeg-Android-API)
+2. [iOS / tvOS API](Migrating-From-MobileFFmpeg-Objective-C-API)
