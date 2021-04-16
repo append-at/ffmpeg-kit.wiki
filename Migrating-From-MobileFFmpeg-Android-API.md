@@ -18,7 +18,7 @@ Please note that `FFmpegKit` provides additional methods for the same `MobileFFm
 | execute | execute | ffprobeExecute |
 | executeAsync | executeAsync | asyncFFprobeExecute |
 | getMediaInformation | getMediaInformation<br/>getMediaInformationAsync | getMediaInformationExecute<br/>asyncGetMediaInformationExecute |
-| getMediaInformationFromCommand | getMediaInformationFromCommand<br/>getMediaInformationFromCommandAsync | |
+| getMediaInformationFromCommand | <sup>getMediaInformationFromCommand<br/>getMediaInformationFromCommandAsync</sup> | |
 | listExecutions | listSessions | getSessions<br/>getSession<br/>getSessionsByState |
 
 <h3>3. Config</h3>
