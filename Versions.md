@@ -22,7 +22,7 @@ Remember that some external libraries are not distributed in `FFmpegKit` binary 
 | [libaom](https://github.com/tanersener/libaom) | - | **v2.0.1** | **v3.1.0** |
 | [libass](https://github.com/tanersener/libass) | **v0.15.0** | v0.15.0 | **v0.15.1** |
 | [libiconv](https://github.com/tanersener/libiconv) | v1.16.2 | v1.16.2 | v1.16.2 |
-| [libilbc](https://github.com/tanersener/libilbc) | v2.0.2 | v2.0.2 | **v3.0.4** |
+| [libilbc](https://github.com/tanersener/libilbc) | v2.0.2 | v2.0.2 | v2.0.2 |
 | [libjpeg-turbo](https://github.com/tanersener/libjpeg-turbo) | **v2.0.6** | v2.0.6 | **v2.1.0** |
 | [libogg](https://github.com/tanersener/ogg) | v1.3.4 | v1.3.4 | v1.3.4 |
 | [libpng](https://github.com/tanersener/libpng) | v1.6.37 | v1.6.37 | v1.6.37 |
