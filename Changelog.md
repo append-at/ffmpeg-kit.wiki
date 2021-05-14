@@ -2,6 +2,11 @@ All notable changes to this project will be documented in this file.
 
 ## [development](https://github.com/tanersener/ffmpeg-kit/tree/development)
 - Uses the new version of `dav1d`, `ffmpeg`
+- Implements `saf` and `fd` protocols on `Android` to address unhandled `Storage Access Framework (SAF)` use cases
+- Fixes `FFmpegKit` issues [#11](https://github.com/tanersener/ffmpeg-kit/issues/11), 
+[#33](https://github.com/tanersener/ffmpeg-kit/issues/33), 
+[#35](https://github.com/tanersener/ffmpeg-kit/issues/35) and 
+[#39](https://github.com/tanersener/ffmpeg-kit/issues/39)
 
 ## [v4.4](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.4) - 03-03-2021
 - Includes `FFmpeg v4.4-dev-3015`
