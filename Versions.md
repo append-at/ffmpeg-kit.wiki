@@ -26,7 +26,7 @@ Remember that some external libraries are not distributed in `FFmpegKit` binary 
 | [libjpeg-turbo](https://github.com/tanersener/libjpeg-turbo) | **v2.0.6** | v2.0.6 | **v2.1.0** |
 | [libogg](https://github.com/tanersener/ogg) | v1.3.4 | v1.3.4 | v1.3.4 |
 | [libpng](https://github.com/tanersener/libpng) | v1.6.37 | v1.6.37 | v1.6.37 |
-| [libsamplerate](https://github.com/tanersener/libsamplerate) | v0.1.9 | v0.1.9 | **0.2.1** |
+| [libsamplerate](https://github.com/tanersener/libsamplerate) | v0.1.9 | v0.1.9 | v0.1.9 |
 | [libsndfile](https://github.com/tanersener/libsndfile) | **v1.0.30** | v1.0.30 | **1.0.31** |
 | [libtheora](https://github.com/tanersener/theora) | v1.1.1 | v1.1.1 | v1.1.1 |
 | [libuuid](https://github.com/tanersener/libuuid) | v1.0.3 | v1.0.3 | v1.0.3 |
@@ -42,7 +42,7 @@ Remember that some external libraries are not distributed in `FFmpegKit` binary 
 | [rubberband](https://github.com/tanersener/rubberband) | - | v1.8.2 | v1.8.2 |
 | [sdl](https://github.com/tanersener/SDL) | - | v2.0.8 | v2.0.8 |
 | [shine](https://github.com/tanersener/shine) | v3.1.1 | v3.1.1 | v3.1.1 |
-| [snappy](https://github.com/tanersener/snappy) | v1.1.8 | v1.1.8 | **v1.1.9** |
+| [snappy](https://github.com/tanersener/snappy) | v1.1.8 | v1.1.8 | v1.1.8 |
 | [soxr](https://github.com/tanersener/soxr) | v0.1.3 | v0.1.3 | v0.1.3 |
 | [speex](https://github.com/tanersener/speex) | v1.2.0 | v1.2.0 | v1.2.0 |
 | [tesseract](https://github.com/tanersener/tesseract) | - | v3.05.02 | v3.05.02 |
