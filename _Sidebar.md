@@ -51,7 +51,7 @@
      -  [[Rebuild Option]]
      -  [[Redownload Option]]
      -  [[Optimize for Speed Option|Speed-Optimization]]
-     -  [[Known Issues]]
+     -  [[Troubleshooting]]
      -  [[ASM Support]]
      -  [[Android|Building-Android]]
         -  [[Prerequisites|Android-Prerequisites]]
