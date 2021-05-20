@@ -1,7 +1,3 @@
-- On very few occasions, top level build scripts fail to build one of the external libraries randomly.
-When the details are analyzed it is seen that compilation fails due to not-existing cpu specific instructions.
-When the top level script is run again the error disappears. I guess somehow cleaning the previous architecture build fails and this breaks the new compilation for that library. It wasn't possible to find the exact cause of this issue since it happens rarely and disappears on the next run.
-
 - The latest versions of `gnutls` depend on `bison` > 2.4. If there is an older `bison` version found then the build fails with the following error. Make sure that your `bison` version is bigger than `2.4` and restart the build.
 
 ```
