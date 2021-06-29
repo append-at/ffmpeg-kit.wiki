@@ -47,7 +47,7 @@ Makefile:513: recipe for target 'fc-cache' failed
 make[2]: *** [fc-cache] Error 1
 ```
 
-- Building `dav1d` for Android may fail with the following error if you're using an incompatible or old version of `meson`. Please upgrade your `meson` to 0.55.x or later to resolve this issue.
+- Building `dav1d` for Android may fail with the following error if you're using an incompatible or old version of `meson`. Please upgrade your `meson` to 0.56.x or later to resolve this issue.
 ```
 meson.build:25:0: ERROR: Could not invoke sanity test executable: [Errno 8] Exec format error: '/home/taner/Projects/ffmpeg-kit/.tmp/cmake/build/android-arm64/dav1d/meson-private/sanitycheckc.exe'.
 ```
