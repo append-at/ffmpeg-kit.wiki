@@ -14,7 +14,7 @@ cmake gcc gperf texinfo yasm nasm bison autogen wget autopoint meson ninja
 - **gcc** required by freetype and fribidi
 - **gperf** required by fontconfig
 - **meson** > 0.56, **ninja** for dav1d
-- **nasm** required for x264 on x86 and x86-64 platforms
+- **nasm** required for x264 and dav1d on x86/x86-64 platforms
 - **texinfo** required by gmp on some platforms
 - **yasm** required for libvpx and x265 on some platforms
 
