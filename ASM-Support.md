@@ -12,7 +12,7 @@ Below you can see the libraries and architectures that do not support asm. Other
 
 ### iOS / macOS / tvOS
 - `gmp`: Enabling assembly on `armv7`, `armv7s`, `arm64` and `arm64e` architectures causes `configure` to fail with `configure: error: cannot determine how to define a 32-bit word`.
-- `kvazaar`, `libass`, `libvpx`, `openh264`: Enabling asm in `x86-64` architecture does not cause any compilation errors. But creating `xcframework` bundles fails with the following error. Assembly is disabled for these libraries in `x86-64` architecture to resolve this error.
+- `kvazaar`, `libaom`, `libass`, `libvpx`, `openh264`: Enabling asm in `x86-64` architecture does not cause any compilation errors. But creating `xcframework` bundles fails with the following error. Assembly is disabled for these libraries in `x86-64` architecture to resolve this error.
 
     `The CodingKeys(stringValue: "SupportedPlatform", intValue: nil) is empty in library -x86_64.`
 
