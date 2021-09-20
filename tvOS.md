@@ -2,7 +2,7 @@
    `FFmpegKit` package names given in the project [README](https://github.com/tanersener/ffmpeg-kit).
 
     ```
-    pod 'ffmpeg-kit-tvos-full', '~> 4.4.LTS'
+    pod 'ffmpeg-kit-tvos-full', '~> 4.5'
     ```
 
 2. Execute synchronous `FFmpeg` commands.
