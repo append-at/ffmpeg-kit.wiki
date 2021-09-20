@@ -1,4 +1,4 @@
-`main` branch includes the source code of the latest published release `v4.4`.
+`main` branch includes the source code of the latest published release `v4.5`.
 
 `development` is the current development branch. It contains unreleased changes and new features planned for the next release.
 
