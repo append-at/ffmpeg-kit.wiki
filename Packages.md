@@ -48,4 +48,5 @@ Below you can see which external libraries and system libraries/frameworks are e
 </tbody>
 </table>
 
- - `AVFoundation` is not available on `tvOS`, `VideoToolbox` is not available on `tvOS` LTS releases
+ - `AVFoundation` is not available on `tvOS`
+ - `VideoToolbox` is not available on LTS releases of `iOS` and `tvOS`
