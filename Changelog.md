@@ -1,15 +1,25 @@
 All notable changes to this project will be documented in this file.
 
 ## [development](https://github.com/tanersener/ffmpeg-kit/tree/development)
+
+## [v4.5](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5) - 18-09-2021
 - Includes `FFmpeg v4.5-dev-2008`
 - Implements `saf` and `fd` protocols on `Android` to address unhandled `Storage Access Framework (SAF)` use cases
 - Drops `VideoToolbox` support from LTS releases of `iOS` since updated `VideoToolbox` implementation requires `iOS` SDK 11.0
 - Embeds external library licenses in Android archives (.aar files)
 - Uses the new versions of `dav1d`, `freetype`, `libogg`, `libvpx`, `libwebp`, `libxml2`, `snappy` and `x264`
-- Fixes `FFmpegKit` issues [#11](https://github.com/tanersener/ffmpeg-kit/issues/11), 
+- Fixes issues [#11](https://github.com/tanersener/ffmpeg-kit/issues/11), 
+[#12](https://github.com/tanersener/ffmpeg-kit/issues/12), 
+[#14](https://github.com/tanersener/ffmpeg-kit/issues/14), 
 [#33](https://github.com/tanersener/ffmpeg-kit/issues/33), 
-[#35](https://github.com/tanersener/ffmpeg-kit/issues/35) and 
-[#39](https://github.com/tanersener/ffmpeg-kit/issues/39)
+[#35](https://github.com/tanersener/ffmpeg-kit/issues/35), 
+[#39](https://github.com/tanersener/ffmpeg-kit/issues/39), 
+[#72](https://github.com/tanersener/ffmpeg-kit/issues/72), 
+[#85](https://github.com/tanersener/ffmpeg-kit/issues/85), 
+[#93](https://github.com/tanersener/ffmpeg-kit/issues/93), 
+[#129](https://github.com/tanersener/ffmpeg-kit/issues/129), 
+[#139](https://github.com/tanersener/ffmpeg-kit/issues/139) and 
+[#144](https://github.com/tanersener/ffmpeg-kit/issues/144)
 
 ## [v4.4](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.4) - 03-03-2021
 - Includes `FFmpeg v4.4-dev-3015`
@@ -38,21 +48,5 @@ All notable changes to this project will be documented in this file.
 [#618](https://github.com/tanersener/mobile-ffmpeg/issues/618),
 [#634](https://github.com/tanersener/mobile-ffmpeg/issues/634),
 [#637](https://github.com/tanersener/mobile-ffmpeg/issues/637),
-[#671](https://github.com/tanersener/mobile-ffmpeg/issues/671),
+[#671](https://github.com/tanersener/mobile-ffmpeg/issues/671) and 
 [#674](https://github.com/tanersener/mobile-ffmpeg/issues/674)
-
-## [v4.4.LTS](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.4.LTS) - 03-03-2021
-Long Term Support packages for FFmpegKit v4.4. **Supports the following device specifications**
-
-- Android
-  - Android 4.1 (API level 16) or later
-  - `arm-v7a`, `arm-v7a-neon`, `arm64-v8a`, `x86` and `x86-64` architectures
-- iOS
-  - Xcode v7.3.1 / iOS SDK 9.3 or later
-  - `armv7`, `arm64`, `i386` and `x86-64` architectures
-- macOS
-  - Xcode v7.3.1 / macOS SDK 10.11 or later
-  - `x86-64` architecture
-- tvOS
-  - Xcode v7.3.1 / tvOS SDK 9.2 or later
-  - `arm64` and `x86-64` architectures
