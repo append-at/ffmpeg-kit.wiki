@@ -19,6 +19,7 @@ Options:
   -f, --force			ignore warnings
   -l, --lts			build lts packages to support API 16+ devices
       --api-level=api		override Android api level [24]
+      --no-ffmpeg-kit-protocols	disable custom ffmpeg-kit protocols (fd, saf)
 
 Licensing options:
   --enable-gpl			allow building GPL libraries, created libs will be licensed under the GPLv3.0 [no]
