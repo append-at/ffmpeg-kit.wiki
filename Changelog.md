@@ -3,6 +3,7 @@ All notable changes to this project will be documented in this file.
 ## [development](https://github.com/tanersener/ffmpeg-kit/tree/development)
 - Uses the new version of `dav1d`, `ffmpeg`
 - Implements `saf` and `fd` protocols on `Android` to address unhandled `Storage Access Framework (SAF)` use cases
+- Drops `VideoToolbox` support from LTS releases of `iOS` since updated `VideoToolbox` implementation requires `iOS` SDK 11.0
 - Fixes `FFmpegKit` issues [#11](https://github.com/tanersener/ffmpeg-kit/issues/11), 
 [#33](https://github.com/tanersener/ffmpeg-kit/issues/33), 
 [#35](https://github.com/tanersener/ffmpeg-kit/issues/35) and 
