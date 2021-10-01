@@ -15,6 +15,7 @@ ffmpeg-kit/
 ├── ios.sh
 ├── macos.sh
 ├── prebuilt/
+├── react-native/
 ├── scripts/
 │   ├── android/
 │   └── apple/
@@ -24,7 +25,7 @@ ffmpeg-kit/
 └── .tmp/
 ```
 
-Project root includes six directories, four top level build scripts (`android.sh`, `ios.sh`, `macos.sh` and `tvos.sh`), one combine script (`apple.sh`) for `Apple` platforms, two LICENSE files, and a README.md 
+Project root includes seven directories, four top level build scripts (`android.sh`, `ios.sh`, `macos.sh` and `tvos.sh`), one combine script (`apple.sh`) for `Apple` platforms, two LICENSE files, and a README.md 
 file.
 
 - `android` folder contains files necessary to build `FFmpegKit` Android library. These files are;
@@ -41,6 +42,8 @@ file.
     - README.md file
 
 - `docs` folder contains documentation files and digital assets.
+
+- `react-native` folder contains the files of the `react-native` plugin that supports `Android` and `iOS` platforms.
 
 - `scripts` directory includes all scripts called by the top-level build scripts.
     - Scripts responsible for cross-compiling external libraries are grouped according to the platform name; they can be found under the `android` and `apple` folders respectively
