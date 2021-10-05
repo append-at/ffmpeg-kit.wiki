@@ -2,25 +2,28 @@ The following table shows how `react-native-ffmpeg` API methods can be migrated 
 
 Please note that `FFmpegKit` provides multiple methods for the some of the `react-native-ffmpeg` functions.
 
-<h3>1. FFmpeg</h3>
+<h3>1. RNFFmpeg</h3>
 
 |        | FFmpegKit | FFmpegKitConfig | Session |
 | :----: | :----: | :----: | :----: |
-| execute | execute | ffmpegExecute |  |
-| executeAsync | executeAsync | asyncFFmpegExecute | |
-| cancel | cancel | | cancel |
+| execute | executeAsync | asyncFFmpegExecute |  |
+| executeWithArguments | executeWithArgumentsAsync | asyncFFmpegExecute |  |
+| executeAsync | executeAsync | asyncFFmpegExecute |  |
+| executeAsyncWithArguments | executeWithArgumentsAsync | asyncFFmpegExecute |  |
+| cancel | cancel |  |  |
+| cancelExecution | cancel | | cancel |
 | listExecutions | listSessions | getSessions<br/>getSession<br/>getSessionsByState |  |
+| parseArguments |  | parseArguments |  |
 
-<h3>2. FFprobe</h3>
+<h3>2. RNFFprobe</h3>
 
 |        | FFprobeKit | FFmpegKitConfig |
 | :----: | :----: | :----: |
-| execute | execute | ffprobeExecute |
-| executeAsync | executeAsync | asyncFFprobeExecute |
-| getMediaInformation | getMediaInformation<br/>getMediaInformationAsync | getMediaInformationExecute<br/>asyncGetMediaInformationExecute |
-| getMediaInformationFromCommand | <sup>getMediaInformationFromCommand<br/>getMediaInformationFromCommandAsync</sup> | |
+| execute |  executeAsync | asyncFFprobeExecute |
+| executeWithArguments | executeWithArgumentsAsync | asyncFFprobeExecute |
+| getMediaInformation | getMediaInformationAsync | asyncGetMediaInformationExecute |
 
-<h3>3. Config</h3>
+<h3>3. RNFFmpegConfig</h3>
 
 |        | FFmpegKitConfig | Session | FFmpegSession |
 | :----: | :----: | :----: | :----: |
