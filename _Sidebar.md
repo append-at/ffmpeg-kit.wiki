@@ -19,6 +19,7 @@
         - [[MobileFFmpeg|Migrating-from-MobileFFmpeg]]
            - [[Android|Migrating-From-MobileFFmpeg-Android-API]]
            - [[Apple|Migrating-From-MobileFFmpeg-Objective-C-API]]
+        - [[ReactNativeFFmpeg|Migrating-From-ReactNativeFFmpeg]]
      -  [[Android|Android]]
         - [[ProGuard|ProGuard-Configuration]]
         - [[C++ Dependency|Android-cpp-dependency]]
