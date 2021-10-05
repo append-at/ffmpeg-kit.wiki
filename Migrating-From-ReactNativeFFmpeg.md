@@ -25,29 +25,24 @@ Please note that `FFmpegKit` provides multiple methods for the some of the `reac
 
 <h3>3. RNFFmpegConfig</h3>
 
-|        | FFmpegKitConfig | Session | FFmpegSession |
-| :----: | :----: | :----: | :----: |
-| enableRedirection | enableRedirection |  |  |
-| disableRedirection | disableRedirection |  |  |
-| getLogLevel | getLogLevel |  |  |
-| setLogLevel | setLogLevel |  |  |
-| enableLogCallback | enableLogCallback |  |  |
-| enableStatisticsCallback | enableStatisticsCallback |  |  |
-| getLastReceivedStatistics | getLastSession<br/>getLastCompletedSession |  | getLastReceivedStatistics<br/>getStatistics<br/>getAllStatistics |
-| resetStatistics |  |  |  |
-| setFontconfigConfigurationPath | setFontconfigConfigurationPath |  |  |
-| setFontDirectory | setFontDirectory<br/>setFontDirectoryList |  |  |
-| getPackageName |  |  |  |
-| getExternalLibraries |  |  |  |
-| registerNewFFmpegPipe | registerNewFFmpegPipe |  |  |
-| closeFFmpegPipe | closeFFmpegPipe |  |  |
-| getSupportedCameraIds | getSupportedCameraIds |  |  |
-| getFFmpegVersion | getFFmpegVersion |  |  |
-| getVersion | getVersion |  |  |
-| isLTSBuild | isLTSBuild |  |  |
-| getBuildDate | getBuildDate |  |  |
-| getLastReturnCode | getLastSession<br/>getLastCompletedSession | getReturnCode |  |
-| getLastCommandOutput | getLastSession<br/>getLastCompletedSession | getOutput<br/>getLogs<br/>getAllLogsAsString |  |
-| printLastCommandOutput |  |  |  |
-| setEnvironmentVariable | setEnvironmentVariable |  |  |
-| ignoreSignal | ignoreSignal |  |  |
+|        | FFmpegKitConfig | Session | FFmpegSession | Packages |
+| :----: | :----: | :----: | :----: | :----: |
+| enableLogCallback | enableLogCallback |  |  |  |
+| enableStatisticsCallback | enableStatisticsCallback |  |  |  |
+| disableLogs | disableLogs |  |  |  |
+| disableRedirection | disableRedirection |  |  |  |
+| disableStatistics | disableStatistics |  |  |  |
+| getExternalLibraries |  |  |  | getExternalLibraries |
+| getFFmpegVersion | getFFmpegVersion |  |  |  |
+| getLastCommandOutput | getLastSession<br/>getLastCompletedSession | getOutput<br/>getLogs<br/>getAllLogsAsString |  |  |
+| getLastReceivedStatistics | getLastSession<br/>getLastCompletedSession |  | getLastReceivedStatistics<br/>getStatistics<br/>getAllStatistics |  |
+| getLastReturnCode | getLastSession<br/>getLastCompletedSession | getReturnCode |  |  |
+| getLogLevel | getLogLevel |  |  |  |
+| getPackageName |  |  |  | getPackageName |
+| getPlatform | getPlatform |  |  |  |
+| registerNewFFmpegPipe | registerNewFFmpegPipe |  |  |  |
+| resetStatistics |  |  |  |  |
+| setEnvironmentVariable | setEnvironmentVariable |  |  |  |
+| setFontconfigConfigurationPath | setFontconfigConfigurationPath |  |  |  |
+| setFontDirectory | setFontDirectory<br/>setFontDirectoryList |  |  |  |
+| setLogLevel | setLogLevel |  |  |  |
