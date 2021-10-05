@@ -9,7 +9,7 @@ Alternatively, you can split your command into arguments yourself and call one o
   `FFmpegKit` packages specified in [Android C++ Dependency Guide](https://github.com/tanersener/ffmpeg-kit/wiki/Android-Cpp-Dependency) include `libc++_shared.so` library. If a second library which also includes `libc++_shared.so` is added as a dependency, `gradle` fails with `More than one file was found with OS independent path 'lib/x86/libc++_shared.so'` error message.
 
   You can fix this error by adding the following block into your `build.gradle`.
-  ```
+  ```yaml
   android {
       packagingOptions {
           pickFirst 'lib/x86/libc++_shared.so'
