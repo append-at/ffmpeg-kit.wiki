@@ -4,4 +4,6 @@
 
 `development-react-native` is specific to `react-native` only and includes all unreleased updates for `react-native` platform.
 
+Similarly, `development-flutter` is specific to `flutter` and includes all future updates for `flutter`.
+
 Other branches are feature branches created to work on a specific long term feature of the project.
