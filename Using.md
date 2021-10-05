@@ -1,5 +1,5 @@
 `FFmpegKit` publishes eight different binary packages on [Github](https://github.com/tanersener/ffmpeg-kit/releases), 
-[Maven Central](https://search.maven.org) and [CocoaPods](https://cocoapods.org).
+[Maven Central](https://search.maven.org), [CocoaPods](https://cocoapods.org) and [npm](https://www.npmjs.com).
 
 Refer to the [Packages](https://github.com/tanersener/ffmpeg-kit/wiki/Packages) to see the details of those packages.
 
