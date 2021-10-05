@@ -5,11 +5,15 @@ Additionally `devices with deprecated camera HAL 1.0 implementations (camera dev
 
 - List available input devices using `getSupportedCameraIds` API method
 
-  `FFmpegKitConfig.getSupportedCameraIds(this);`
+  ```java
+  FFmpegKitConfig.getSupportedCameraIds(this);
+  ```
 
 - Record the video stream into a file with the command below
 
-  `-f android_camera -i 0:0 -r 30 -pixel_format bgr0 -t 00:00:05 <record file path>`
+  ```bash
+  -f android_camera -i 0:0 -r 30 -pixel_format bgr0 -t 00:00:05 <record file path>
+  ```
 
 - Refer to [android_camera input device documentation](https://www.ffmpeg.org/ffmpeg-devices.html#android_005fcamera) for all available options of android_camera input device
 
@@ -24,7 +28,9 @@ Built-in camera and microphone can be accessed using `AVFoundation` input device
 
 - List available input devices by running this
 
-  `-f avfoundation -list_devices true -i \"\"`
+  ```bash
+  -f avfoundation -list_devices true -i \"\"
+  ```
 
   ```
   AVFoundation video devices:
@@ -36,6 +42,8 @@ Built-in camera and microphone can be accessed using `AVFoundation` input device
 
 - Record video and audio streams into a file with the following command
 
-  `-f avfoundation -r 30 -video_size 1280x720 -pixel_format bgr0 -i 0:0 -vcodec h264_videotoolbox -vsync 2 -f h264 -t 00:00:05 <record file path>`
+  ```bash
+  -f avfoundation -r 30 -video_size 1280x720 -pixel_format bgr0 -i 0:0 -vcodec h264_videotoolbox -vsync 2 -f h264 -t 00:00:05 <record file path>
+  ```
 
 - Refer to [AVFoundation input device documentation](https://ffmpeg.org/ffmpeg-devices.html#avfoundation) for all available options of AVFoundation input device
