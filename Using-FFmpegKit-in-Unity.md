@@ -5,7 +5,7 @@
   - Please note that `Main` releases support API Level 24 and `LTS` releases support API Level 16.
 
 - Disable the handling of `SIGXCPU` signal by running the following code block.
-    ```
+    ```java
     AndroidJavaClass configClass = new AndroidJavaClass("com.arthenica.ffmpegkit.FFmpegKitConfig");
     AndroidJavaObject paramVal = new AndroidJavaClass("com.arthenica.ffmpegkit.Signal").GetStatic<AndroidJavaObject>("SIGXCPU");
     configClass.CallStatic("ignoreSignal", new object[] { paramVal });
@@ -13,7 +13,7 @@
 
 - Use the following code block to call `execute` method and run `ffmpeg` commands.
 
-    ```
+    ```java
     AndroidJavaClass javaClass = new AndroidJavaClass("com.arthenica.ffmpegkit.FFmpegKit");
     AndroidJavaObject session = javaClass.CallStatic<AndroidJavaObject>("execute", new object[] {"-version"});
 
@@ -22,7 +22,7 @@
     ```
 
 - You can call other `ffmpeg-kit` API methods using a similar approach.
-    ```
+    ```java
     string output = session.Call<string>("getOutput", new object[] {});
     Debug.Log("Output " + output);
     ```
