@@ -1,8 +1,8 @@
 #### 1. Using Space Character In a Command String
 
-`execute()` method in `FFmpegKit` and `FFprobeKit` splits a command into arguments by using the space character as a delimiter. If one of your command parameters include a space character inside then it will be split into two parameters and your command execution will fail. To prevent that, wrap that parameter using single or double quotes. Wrapping will prevent the parameter from being split.
+`execute()` and `executeAsync()` methods in `FFmpegKit` and `FFprobeKit` splits a command into arguments by using the space character as a delimiter. If one of your command parameters include a space character inside then it will be split into two parameters and your command execution will fail. To prevent that, wrap that parameter using single or double quotes. Wrapping will prevent the parameter from being split.
 
-Alternatively, you can split your command into arguments yourself and call one of the overloaded `execute()` methods with the created arguments array.
+Alternatively, you can split your command into arguments yourself and call one of the overloaded `execute()`/`executeAsync()` methods that accept arguments array.
 
 #### 2. Depending Another Android Library Containing `libc++_shared.so`
 
@@ -24,7 +24,7 @@ Alternatively, you can split your command into arguments yourself and call one o
 
 `ffmpeg` requires a valid `fontconfig` configuration to render subtitles. Unfortunately, `Android` does not include a default `fontconfig` configuration. Therefore, if you do not register a font or specify a `fontconfig` configuration under `Android`, then the burning process will not produce any errors but subtitles won't be burned into your file. 
 
-You can overcome this behaviour by registering the fonts under a directory using the `FFmpegKitConfig.setFontDirectory` method or by specifying your own `fontconfig` configuration using `FFmpegKitConfig.setFontconfigConfigurationPath`.
+You can overcome this behaviour by registering the fonts under a directory using the `FFmpegKitConfig.setFontDirectory` methods or by specifying your own `fontconfig` configuration using `FFmpegKitConfig.setFontconfigConfigurationPath`.
 
 #### 4. drawtext Filter on Android
 
@@ -37,12 +37,12 @@ Error reinitializing filters!
 Failed to inject frame into filter network: No such file or directory
 ```
 
-You can overcome this behaviour by registering the fonts under a directory using the `FFmpegKitConfig.setFontDirectory` method or by specifying your own `fontconfig` configuration using `FFmpegKitConfig.setFontconfigConfigurationPath`.
+You can overcome this behaviour by registering the fonts under a directory using the `FFmpegKitConfig.setFontDirectory` methods or by specifying your own `fontconfig` configuration using `FFmpegKitConfig.setFontconfigConfigurationPath`.
 
 #### 5. Using System Fonts on Android
 
-System fonts on `Android` are stored under the `/system/fonts` folder. You can use those fonts in your `ffmpeg` commands by registering `/system/fonts` as a font directory via the `FFmpegKitConfig.setFontDirectory` method.
+System fonts on `Android` are stored under the `/system/fonts` folder. You can use those fonts in your `ffmpeg` commands by registering `/system/fonts` as a font directory via the `FFmpegKitConfig.setFontDirectory` methods.
 
 #### 6. Using System Fonts on Apple Platforms
 
-System fonts on `Apple` platforms are stored under the `/System/Library/Fonts` and/or `/System/Library/Fonts/Cache` folders. You can use those fonts in your `ffmpeg` commands by registering `/System/Library/Fonts` as a font directory via the `[FFmpegKitConfig setFontDirectory]` method.
+System fonts on `Apple` platforms (`iOS`, `macOS`, `tvOS`) are stored under the `/System/Library/Fonts` and/or `/System/Library/Fonts/Cache` folders. You can use those fonts in your `ffmpeg` commands by registering `/System/Library/Fonts` as a font directory via the `[FFmpegKitConfig setFontDirectory]` methods.
