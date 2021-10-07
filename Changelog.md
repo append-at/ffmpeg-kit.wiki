@@ -5,6 +5,7 @@ All notable changes to this project will be documented in this file.
 ## [v4.5](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5) - 18-09-2021
 - Includes `FFmpeg v4.5-dev-2008`
 - Adds support for `React Native` (on `01-10-2021`)
+- Adds support for `Flutter` (on `06-10-2021`)
 - Implements `saf` and `fd` protocols on `Android` to address unhandled `Storage Access Framework (SAF)` use cases
 - Drops `VideoToolbox` support from LTS releases of `iOS` since updated `VideoToolbox` implementation requires `iOS` SDK 11.0
 - Embeds external library licenses in Android archives (.aar files)
