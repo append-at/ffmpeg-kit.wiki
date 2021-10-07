@@ -1,4 +1,4 @@
-Use sidebar to navigate to the API documentation. 
+Use sidebar to navigate native API documentation. 
 
 **Android API** is the `Java` API that comes with `FFmpegKit` `Android` library
 
