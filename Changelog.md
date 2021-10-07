@@ -13,6 +13,7 @@ All notable changes to this project will be documented in this file.
 - Fixes issues [#11](https://github.com/tanersener/ffmpeg-kit/issues/11), 
 [#12](https://github.com/tanersener/ffmpeg-kit/issues/12), 
 [#14](https://github.com/tanersener/ffmpeg-kit/issues/14), 
+[#23](https://github.com/tanersener/ffmpeg-kit/issues/23), 
 [#33](https://github.com/tanersener/ffmpeg-kit/issues/33), 
 [#35](https://github.com/tanersener/ffmpeg-kit/issues/35), 
 [#39](https://github.com/tanersener/ffmpeg-kit/issues/39), 
