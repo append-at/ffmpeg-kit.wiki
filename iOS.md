@@ -1,13 +1,12 @@
-1. Add `FFmpegKit` dependency to your `Podfile` in `ffmpeg-kit-ios-<package name>` pattern. Use one of the 
+1. Add `FFmpegKit` dependency to your `Podfile` in `ffmpeg-kit-<platform>-<package name>` pattern. Use one of the 
    `FFmpegKit` package names given in the project [README](https://github.com/tanersener/ffmpeg-kit).
 
-    ```
+    ```yaml
     pod 'ffmpeg-kit-ios-full', '~> 4.5'
-    ```
 
 2. Execute synchronous `FFmpeg` commands.
 
-    ```
+    ```objectivec
     #include <ffmpegkit/FFmpegKit.h>
 
     FFmpegSession *session = [FFmpegKit execute:@"-i file1.mp4 -c:v mpeg4 file2.mp4"];
@@ -31,7 +30,7 @@
 3. Each `execute` call (sync or async) creates a new session. Access every detail about your execution from the
    session created.
 
-    ```
+    ```objectivec
     FFmpegSession *session = [FFmpegKit execute:@"-i file1.mp4 -c:v mpeg4 file2.mp4"];
 
     // Unique session id created for this execution
@@ -68,7 +67,7 @@
 
 4. Execute asynchronous `FFmpeg` commands by providing session specific `execute`/`log`/`session` callbacks.
 
-    ```
+    ```objectivec
     id<Session> session = [FFmpegKit executeAsync:@"-i file1.mp4 -c:v mpeg4 file2.mp4" withExecuteCallback:^(id<Session> session){
         SessionState state = [session getState];
         ReturnCode *returnCode = [session getReturnCode];
@@ -92,7 +91,7 @@
 
     - Synchronous
 
-    ```
+    ```objectivec
     FFprobeSession *session = [FFprobeKit execute:ffprobeCommand];
 
     if ([ReturnCode isSuccess:[session getReturnCode]]) {
@@ -102,7 +101,7 @@
 
    - Asynchronous
 
-    ```
+    ```objectivec
     [FFprobeKit executeAsync:ffmpegCommand withExecuteCallback:^(id<Session> session) {
 
         CALLED WHEN SESSION IS EXECUTED
@@ -112,7 +111,7 @@
 
 6. Get media information for a file.
 
-    ```
+    ```objectivec
     MediaInformationSession *mediaInformation = [FFprobeKit getMediaInformation:"<file path or uri>"];
     MediaInformation *mediaInformation =[mediaInformation getMediaInformation];
     ```
@@ -120,17 +119,17 @@
 7. Stop ongoing `FFmpeg` operations.
 
    - Stop all executions
-       ```
+       ```objectivec
        [FFmpegKit cancel];
        ```
    - Stop a specific session
-       ```
+       ```objectivec
        [FFmpegKit cancel:sessionId];
        ```
 
 8. Get previous `FFmpeg` and `FFprobe` sessions from session history.
 
-    ```
+    ```objectivec
     NSArray* sessions = [FFmpegKitConfig getSessions];
     for (int i = 0; i < [sessions count]; i++) {
         id<Session> session = [sessions objectAtIndex:i];
@@ -148,7 +147,7 @@
 
     - Execute Callback, called when an async execution is ended
 
-        ```
+        ```objectivec
         [FFmpegKitConfig enableExecuteCallback:^(id<Session> session) {
             ...
         }];
@@ -156,7 +155,7 @@
 
     - Log Callback, called when a session generates logs
 
-        ```
+        ```objectivec
         [FFmpegKitConfig enableLogCallback:^(Log *log) {
             ...
         }];
@@ -164,7 +163,7 @@
 
     - Statistics Callback, called when a session generates statistics
 
-        ```
+        ```objectivec
         [FFmpegKitConfig enableStatisticsCallback:^(Statistics *statistics) {
             ...
         }];
@@ -172,12 +171,12 @@
 
 10. Ignore the handling of a signal. Required by `Mono` and frameworks that use `Mono`, e.g. `Unity` and `Xamarin`.
 
-    ```
+    ```objectivec
     [FFmpegKitConfig ignoreSignal:SIGXCPU];
     ```
 
 11. Register system fonts and custom font directories.
 
-    ```
-    [FFmpegKitConfig setFontDirectoryList:<array of folders with fonts> with:nil];
+    ```objectivec
+    [FFmpegKitConfig setFontDirectoryList:[NSArray arrayWithObjects:@"/System/Library/Fonts", @"<folder with fonts>", nil] with:nil];
     ```
