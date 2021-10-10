@@ -4,7 +4,7 @@ Remember that some external libraries are not distributed in `FFmpegKit` binary 
 
 |        | v4.4 | v4.5 | master | development |
 | :----: | :----: | :----: | :----: | :----: |
-| [FFmpeg](https://github.com/tanersener/FFmpeg) | **v4.4-dev-3015** |  **v4.5-dev-2008** | **v4.5-dev-2008** | **v4.5-dev-2008** |
+| [FFmpeg](https://github.com/tanersener/FFmpeg) | **v4.4-dev-3015** |  **v4.5-dev-2008** | **v4.5-dev-2008** | **v4.5-dev-2655** |
 | [chromaprint](https://github.com/tanersener/chromaprint) | - | - | v1.5.0 | v1.5.0 |
 | [cpu-features](https://github.com/tanersener/cpu_features) | **v0.6.0** | v0.6.0 | v0.6.0 | v0.6.0 |
 | [dav1d](https://github.com/tanersener/dav1d) | **v0.8.1** | **0.9.2** | **0.9.2** | **0.9.2** |
