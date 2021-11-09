@@ -42,5 +42,5 @@ options to disable all `FFmpeg` components and enable only necessary ones (`scal
     --enable-muxer=mp4 \
     --enable-protocol=file \
     --enable-encoder=mpeg4 \
-    --enable-filter=scale \
+    --enable-filter=scale,null,format \
 ```
