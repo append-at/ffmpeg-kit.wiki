@@ -33,13 +33,14 @@ Enabling/disabling a component can be done by appending options to `configure` l
 In order to scripts the smallest possible binary, you need to disable all `FFmpeg` components and enable only required ones.
 
 For example, if you are using `FFmpegKit` to read `JPEG` files and create an `mpeg4` video, you can use the following 
-options to disable all `FFmpeg` components and enable only necessary ones.
+options to disable all `FFmpeg` components and enable only necessary ones (`scale` filter is added for format conversion).
 
 ```
     --disable-everything \
     --enable-decoder=bmp,jpeg2000,jpegls,mjpeg,mjpegb,smvjpeg \
-    --enable-demuxer=bmp,jpeg2000,jpegls,mjpeg,mjpegb,smvjpeg \
+    --enable-demuxer=bmp,jpeg2000,jpegls,mjpeg,mjpegb,smvjpeg,image2 \
     --enable-muxer=mp4 \
     --enable-protocol=file \
     --enable-encoder=mpeg4 \
+    --enable-filter=scale \
 ```
