@@ -9,7 +9,7 @@ Additionally `devices with deprecated camera HAL 1.0 implementations (camera dev
   FFmpegKitConfig.getSupportedCameraIds(this);
   ```
 
-- Record the video stream into a file with the command below
+- Record the video stream (audio not supported) into a file with the command below
 
   ```bash
   -f android_camera -i 0:0 -r 30 -pixel_format bgr0 -t 00:00:05 <record file path>
