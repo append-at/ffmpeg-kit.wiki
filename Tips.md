@@ -46,3 +46,7 @@ System fonts on `Android` are stored under the `/system/fonts` folder. You can u
 #### 6. Using System Fonts on Apple Platforms
 
 System fonts on `Apple` platforms (`iOS`, `macOS`, `tvOS`) are stored under the `/System/Library/Fonts` and/or `/System/Library/Fonts/Cache` folders. You can use those fonts in your `ffmpeg` commands by registering `/System/Library/Fonts` as a font directory via the `[FFmpegKitConfig setFontDirectory]` methods.
+
+#### 7. Installing the LTS Versions on Flutter
+
+If you use the caret syntax to define the LTS version in `pubspec.yaml` e.g. `ffmpeg_kit_flutter: ^4.5.0-LTS`, `flutter pub get` may install the non-LTS version of the plugin. You can resolve this by manually editing the `pubspec.lock` file and adding `-LTS` suffix to the version.
