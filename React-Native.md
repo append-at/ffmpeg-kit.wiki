@@ -4,6 +4,23 @@
     yarn add ffmpeg-kit-react-native
     ```
 
+    - Installing `ffmpeg-kit-react-native` enables the `https` package by default. It is possible to enable other packages using the instructions below.
+
+      **Android:** Edit `android/build.gradle` file and add the package name in `ext.ffmpegKitPackage` variable.
+
+        ```groovy
+        ext {
+            ffmpegKitPackage = "<package name>"
+        }
+
+        ```
+
+      **iOS:** Edit `ios/Podfile` file and add the package name as `subspec`. After that run `pod install` again.
+
+        ```ruby
+        pod 'ffmpeg-kit-react-native', :subspecs => ['<package name>'], :podspec => '../node_modules/ffmpeg-kit-react-native/ffmpeg-kit-react-native.podspec'
+        ```
+
 2. Execute FFmpeg commands.
 
     ```js
