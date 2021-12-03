@@ -4,6 +4,12 @@
     dependencies:
       ffmpeg_kit_flutter: ^4.5.0
     ```
+    - Installing `ffmpeg_kit_flutter` enables the `https` package by default. It is possible to install the other packages using the following dependency format instead.
+
+      ```yaml
+      dependencies:
+        ffmpeg_kit_flutter_<package name>: ^4.5.0
+      ```
 
 2. Execute FFmpeg commands.
 
