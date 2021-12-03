@@ -1,4 +1,4 @@
-1. Add `ffmpeg_kit_flutter` as a dependency in your `pubspec.yaml` file.
+1. Add `ffmpeg_kit_flutter` as a dependency into your `pubspec.yaml` file.
 
     ```yaml
     dependencies:
