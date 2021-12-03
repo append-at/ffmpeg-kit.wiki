@@ -4,6 +4,8 @@
 
   - Please note that `Main` releases support API Level 24 and `LTS` releases support API Level 16.
 
+- `FFmpegKit` Android library depends on [smart-exception](https://github.com/tanersener/smart-exception) library. It must be imported as well. Go to the [Releases](https://github.com/tanersener/smart-exception/releases) page, find the latest release, download the `smart-exception-common-a.b.c.jar` and `smart-exception-java-a.b.c.jar` files and copy them under the `<Your Unity Project Name>/Assets/Plugins/Android` folder.
+
 - Disable the handling of `SIGXCPU` signal by running the following code block.
     ```java
     AndroidJavaClass configClass = new AndroidJavaClass("com.arthenica.ffmpegkit.FFmpegKitConfig");
