@@ -2,7 +2,7 @@
    `ffmpeg-kit-<package name>` pattern. Use one of the `FFmpegKit` package names given in the 
    project [README](https://github.com/tanersener/ffmpeg-kit).
 
-    ```yaml
+    ```gradle
     repositories {
         mavenCentral()
     }
