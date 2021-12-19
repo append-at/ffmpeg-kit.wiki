@@ -8,7 +8,7 @@
 
       **Android:** Edit `android/build.gradle` file and add the package name in `ext.ffmpegKitPackage` variable.
 
-        ```groovy
+        ```gradle
         ext {
             ffmpegKitPackage = "<package name>"
         }
