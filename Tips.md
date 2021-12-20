@@ -49,4 +49,4 @@ System fonts on `Apple` platforms (`iOS`, `macOS`, `tvOS`) are stored under the 
 
 #### 7. Installing the LTS Versions on Flutter
 
-If you use the caret syntax to define the LTS version in `pubspec.yaml` e.g. `ffmpeg_kit_flutter: ^4.5.0-LTS`, `flutter pub get` may install the non-LTS version of the plugin. You can resolve this by manually editing the `pubspec.lock` file and adding `-LTS` suffix to the version.
+If you use the caret syntax to define the LTS version in `pubspec.yaml` e.g. `ffmpeg_kit_flutter: ^4.5.0-LTS`, `flutter pub get` may install the non-LTS version of the plugin. You can resolve this by not using the caret syntax and defining the exact LTS version in `pubspec.yaml`. 
