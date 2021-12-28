@@ -38,6 +38,7 @@ Remember that some external libraries are not distributed in `FFmpegKit` binary 
 | [nettle](https://github.com/tanersener/nettle) | **v3.7** | **v3.7.3** | **v3.7.3** | **v3.7.3** |
 | [opencore-amr](https://github.com/tanersener/opencore-amr) | v0.1.5 | v0.1.5 | v0.1.5 | v0.1.5 |
 | [openh264](https://github.com/tanersener/openh264) | - | - | v2.1.1 | v2.1.1 |
+| [openssl](https://github.com/tanersener/openssl) | - | - | - | v3.0.1 |
 | [opus](https://github.com/tanersener/opus) | v1.3.1 | v1.3.1 | v1.3.1 | v1.3.1 |
 | [rubberband](https://github.com/tanersener/rubberband) | - | - | v1.8.2 | v1.8.2 |
 | [sdl](https://github.com/tanersener/SDL) | - | - | v2.0.8 | v2.0.8 |
@@ -45,6 +46,7 @@ Remember that some external libraries are not distributed in `FFmpegKit` binary 
 | [snappy](https://github.com/tanersener/snappy) | v1.1.8 | **v1.1.9** | **v1.1.9** | **v1.1.9** |
 | [soxr](https://github.com/tanersener/soxr) | v0.1.3 | v0.1.3 | v0.1.3 | v0.1.3 |
 | [speex](https://github.com/tanersener/speex) | v1.2.0 | v1.2.0 | v1.2.0 | v1.2.0 |
+| [srt](https://github.com/tanersener/srt) | - | - | - | v1.4.4 |
 | [tesseract](https://github.com/tanersener/tesseract) | - | - | v3.05.02 | v3.05.02 |
 | [tiff](https://github.com/tanersener/libtiff) | v4.1.0 | v4.1.0 | v4.1.0 | v4.1.0 |
 | [twolame](https://github.com/tanersener/twolame) | v0.4 | v0.4 | v0.4 | v0.4 |
@@ -52,3 +54,4 @@ Remember that some external libraries are not distributed in `FFmpegKit` binary 
 | [x264](https://github.com/tanersener/x264) | **v20200912-stable** | **v20210412-stable** | **v20210412-stable** | **v20210412-stable** |
 | [x265](https://github.com/tanersener/x265) | v3.4 | v3.4 | v3.4 | v3.4 |
 | [xvidcore](https://github.com/tanersener/xvidcore) | v1.3.7 | v1.3.7 | v1.3.7 | v1.3.7 |
+| [zimg](https://github.com/tanersener/zimg) | - | - | - | v3.0.3 |
