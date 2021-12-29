@@ -37,6 +37,7 @@
 | [nettle](https://www.gnu.org/software/nettle) | LGPL v3.0 |
 | [opencore-amr](https://sourceforge.net/projects/opencore-amr) | Apache License v2.0 |
 | [openh264](https://github.com/cisco/openh264) | FreeBSD License |
+| [openssl](https://www.openssl.org) | Apache License 2.0 |
 | [opus](http://opus-codec.org) | Modified BSD License |
 | [rubberband](https://breakfastquay.com/rubberband) | GPL v2.0+ |
 | [sdl](https://www.libsdl.org) | zlib License |
@@ -44,6 +45,7 @@
 | [snappy](https://github.com/google/snappy) | New BSD License |
 | [soxr](https://sourceforge.net/projects/soxr) | LGPL v2.1+ |
 | [speex](https://www.speex.org) | Revised BSD License |
+| [srt](https://github.com/Haivision/srt) | Mozilla Public License 2.0 |
 | [tesseract](https://github.com/tesseract-ocr/tesseract) | Apache License v2.0 |
 | [tiff](http://www.libtiff.org) | BSD like license |
 | [twolame](http://www.twolame.org) | LGPL v2.1+ |
@@ -51,3 +53,4 @@
 | [x264](https://www.videolan.org/developers/x264.html) | GPL v2.0 |
 | [x265](https://bitbucket.org/multicoreware/x265/wiki/Home) | GPL v2.0 |
 | [xvidcore](https://labs.xvid.com/source/) | GPL v2.0 |
+| [zimg](https://github.com/sekrit-twc/zimg) | WTFPL License |
