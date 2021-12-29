@@ -34,17 +34,21 @@ Below you can see the list of external libraries supported by `FFmpegKit` and su
     - depends libiconv
 - opencore-amr
 - openh264
+- openssl
 - opus
 - sdl
 - shine
 - snappy
 - soxr
 - speex
+- srt
+    - depends openssl
 - tesseract
     - depends leptonica
 - twolame
     - depends libsndfile
 - vo-amrwbenc
+- zimg
 
 ### External Libraries with GPL License
 
