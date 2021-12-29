@@ -1,4 +1,4 @@
-`FFmpegKit` `LTS` releases publish `tvOS` universal binaries of all packages. You can import them into your project using instructions below.
+Current releases of `FFmpegKit` does not publish universal binaries. `v4.5.LTS` was the last release that published `tvOS` universal binaries of all packages. You can import them into your project using instructions below. 
 
 <br/>
 
