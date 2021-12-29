@@ -2,7 +2,16 @@ In order to use `FFmpegKit` in commercial applications, there are two things tha
 
 ### 1. Licenses
 
-Please note that `iOS`, `macOS` and `tvOS` libraries are static and `Android` libraries are dynamic/shared.
+The following conditions must be met based on the platform and the version you're using in your application.
+
+|        | Android | Apple (iOS, macOS, tvOS) |
+| :----: | :----: |:----:|
+| v4.5.1 | dynamic/shared library | dynamic/shared library |
+| v4.5.1.LTS | dynamic/shared library | dynamic/shared library |
+| v4.5 | dynamic/shared library | static library |
+| v4.5.LTS | dynamic/shared library | static library |
+| v4.4 | dynamic/shared library | static library |
+| v4.4.LTS | dynamic/shared library | static library |
 
 - `Dynamic LGPL libraries` of `FFmpegKit` can be used in a commercial applications. In this using scheme, commercial application will have its own license and `FFmpegKit` will be licensed under `LGPL`. The most important part of this scheme is, users of commercial application should be able to and allowed to replace `FFmpegKit` library with another version. It can be hard to achieve that in `Apple App Store` and `Google Play Store`, so be aware of this situation.
 
