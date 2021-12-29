@@ -191,6 +191,10 @@ license does not cover the `MPEG LA` licensing fees. If you build `FFmpegKit` wi
 library, then you are subject to pay `MPEG LA` licensing fees. 
 Refer to [OpenH264 FAQ](https://www.openh264.org/faq.html) page for the details.
 
+### openssl
+
+`openssl` is licensed under the `Apache License 2.0`.
+
 ### opus
 
 `opus` is licensed under the `3-clause BSD` License.
@@ -215,6 +219,10 @@ Refer to [OpenH264 FAQ](https://www.openh264.org/faq.html) page for the details.
 
 `speex` is licensed under the `Revised BSD` License.
 
+### srt
+
+`srt` is licensed under the `Mozilla Public License 2.0`.
+
 ### tesseract
 
 `tesseract` is licensed under the `Apache License v2.0`.
@@ -231,3 +239,6 @@ Refer to [OpenH264 FAQ](https://www.openh264.org/faq.html) page for the details.
 
 `vo-amrwbenc` is licensed under the `Apache License v2.0`.
 
+### zimg
+
+`zimg` is licensed under the `WTFPL License`.
