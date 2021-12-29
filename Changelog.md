@@ -1,6 +1,30 @@
 All notable changes to this project will be documented in this file.
 
 ## [development](https://github.com/tanersener/ffmpeg-kit/tree/development)
+- Includes `FFmpeg v4.5-dev-3393`
+- Switches to shared/dynamic libraries on Apple platforms (`ios`, `macos`, `tvos`)
+  - Drops support for building static (.a) libraries
+  - Drops support for building universal (fat) binaries
+- API Changes
+  - Replaces `ExecuteCallback` with session specific `CompleteCallback` types (`FFmpegSessionCompleteCallback`, `FFprobeSessionCompleteCallback`, `MediaInformationSessionCompleteCallback`)
+  - `execute()` methods that accept `String[]` are renamed as `executeWithArguments()` on `Android`
+  - `saf` protocol urls created by `FFmpegKit.getSafParameter` methods are no longer single-use. They can be re-used multiple times
+  - New `FFmpegKit.getSafParameter` method that allows providing a custom open mode
+  - Implements chapters in `MediaInformation` class
+- Adds support for `zimg` library (enables `zscale` filter)
+- Enables 10bit pixel formats in `x265`
+- Uses the new versions of `fontconfig`, `freetype`, `fribidi`, `kvazaar`, `libvpx` and `x264`
+- Fixes issues [#28](https://github.com/tanersener/ffmpeg-kit/issues/28), 
+[#152](https://github.com/tanersener/ffmpeg-kit/issues/152), 
+[#167](https://github.com/tanersener/ffmpeg-kit/issues/167), 
+[#171](https://github.com/tanersener/ffmpeg-kit/issues/171), 
+[#174](https://github.com/tanersener/ffmpeg-kit/issues/174), 
+[#187](https://github.com/tanersener/ffmpeg-kit/issues/187), 
+[#192](https://github.com/tanersener/ffmpeg-kit/issues/192), 
+[#196](https://github.com/tanersener/ffmpeg-kit/issues/196), 
+[#197](https://github.com/tanersener/ffmpeg-kit/issues/197), 
+[#205](https://github.com/tanersener/ffmpeg-kit/issues/205) and 
+[#241](https://github.com/tanersener/ffmpeg-kit/issues/241)
 
 ## [v4.5](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5) - 18-09-2021
 - Includes `FFmpeg v4.5-dev-2008`
