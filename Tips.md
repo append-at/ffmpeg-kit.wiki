@@ -2,7 +2,7 @@
 
 `execute()` and `executeAsync()` methods in `FFmpegKit` and `FFprobeKit` splits a command into arguments by using the space character as a delimiter. If one of your command parameters include a space character inside then it will be split into two parameters and your command execution will fail. To prevent that, wrap that parameter using single or double quotes. Wrapping will prevent the parameter from being split.
 
-Alternatively, you can split your command into arguments yourself and call one of the overloaded `execute()`/`executeAsync()` methods that accept arguments array.
+Alternatively, you can split your command into arguments yourself and call one of the overloaded `executeWithArguments()`/`executeWithArgumentsAsync()` methods that accept arguments array.
 
 #### 2. Depending Another Android Library Containing `libc++_shared.so`
 
