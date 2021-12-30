@@ -4,6 +4,8 @@ The following table shows each `FFmpegKit` release and which NDK release is used
 
 |  FFmpegKit | Android NDK |
 | :----: | :----: |
+| [4.5.1](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5.1) | r22b<br/>r23b |
+| [4.5.1.LTS](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5.1.LTS) | r22b<br/>r23b |
 | [4.5](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5) | r21e<br/>r22b<br/>r23 |
 | [4.5.LTS](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5.LTS) | r21e<br/>r22b<br/>r23 |
 | [4.4](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.4) | r22 |
