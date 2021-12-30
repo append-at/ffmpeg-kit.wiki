@@ -2,7 +2,7 @@
    `FFmpegKit` package names given in the project [README](https://github.com/tanersener/ffmpeg-kit).
 
     ```ruby
-    pod 'ffmpeg-kit-macos-full', '~> 4.5'
+    pod 'ffmpeg-kit-macos-full', '~> 4.5.1'
     ```
 
 2. Execute synchronous `FFmpeg` commands.
@@ -69,7 +69,7 @@
 4. Execute asynchronous `FFmpeg` commands by providing session specific `execute`/`log`/`session` callbacks.
 
     ```objectivec
-    id<Session> session = [FFmpegKit executeAsync:@"-i file1.mp4 -c:v mpeg4 file2.mp4" withExecuteCallback:^(id<Session> session){
+    FFmpegSession* session = [FFmpegKit executeAsync:@"-i file1.mp4 -c:v mpeg4 file2.mp4" withCompleteCallback:^(FFmpegSession* session){
         SessionState state = [session getState];
         ReturnCode *returnCode = [session getReturnCode];
 
@@ -103,7 +103,7 @@
    - Asynchronous
 
     ```objectivec
-    [FFprobeKit executeAsync:ffmpegCommand withExecuteCallback:^(id<Session> session) {
+    [FFprobeKit executeAsync:ffmpegCommand withCompleteCallback:^(FFprobeSession* session) {
 
         CALLED WHEN SESSION IS EXECUTED
 
@@ -146,10 +146,18 @@
 
 9. Enable global callbacks.
 
-    - Execute Callback, called when an async execution is ended
+    - Session type specific Complete Callbacks, called when an async session has been completed
 
         ```objectivec
-        [FFmpegKitConfig enableExecuteCallback:^(id<Session> session) {
+        [FFmpegKitConfig enableFFmpegSessionCompleteCallback:^(FFmpegSession* session) {
+            ...
+        }];
+
+        [FFmpegKitConfig enableFFprobeSessionCompleteCallback:^(FFprobeSession* session) {
+            ...
+        }];
+
+        [FFmpegKitConfig enableMediaInformationSessionCompleteCallback:^(MediaInformationSession* session) {
             ...
         }];
         ```
@@ -181,4 +189,3 @@
     ```objectivec
     [FFmpegKitConfig setFontDirectoryList:[NSArray arrayWithObjects:@"/System/Library/Fonts", @"<folder with fonts>", nil] with:nil];
     ```
-
