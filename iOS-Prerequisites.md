@@ -19,6 +19,6 @@ cmake gcc gperf texinfo yasm nasm bison autogen wget autopoint meson ninja
 - **yasm** required for libvpx and x265 on some platforms
 
 **3.** iOS builds require these additional packages.
-- **Xcode 7.3.1** or later
-- **iOS SDK 9.3** or later
+- **Xcode 8.0** or later
+- **iOS SDK 10** or later
 - **Command Line Tools**
