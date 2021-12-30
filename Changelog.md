@@ -1,6 +1,8 @@
 All notable changes to this project will be documented in this file.
 
 ## [development](https://github.com/tanersener/ffmpeg-kit/tree/development)
+
+## [v4.5.1](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5.1) - 30-12-2021
 - Includes `FFmpeg v4.5-dev-3393`
 - Switches to shared/dynamic libraries on Apple platforms (`ios`, `macos`, `tvos`)
   - Drops support for building static (.a) libraries
