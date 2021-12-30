@@ -19,6 +19,6 @@ cmake gcc gperf texinfo yasm nasm bison autogen wget autopoint meson ninja
 - **yasm** required for libvpx and x265 on some platforms
 
 **3.** tvOS builds require these additional packages.
-- **Xcode 7.3.1** or later
-- **tvOS SDK 9.2** or later
+- **Xcode 8.0** or later
+- **tvOS SDK 10.0** or later
 - **Command Line Tools**
