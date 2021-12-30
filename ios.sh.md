@@ -18,7 +18,9 @@ Options:
   -s, --speed			optimize for speed instead of size
   -f, --force			ignore warnings
   -x, --xcframework		build xcframework bundles instead of framework bundles and universal libraries
-  -l, --lts			build lts packages to support sdk 9.3+ devices
+  -l, --lts			build lts packages to support sdk 10+ devices
+      --target=ios sdk version			override minimum deployment target [12.1]
+      --mac-catalyst-target=ios sdk version	override minimum deployment target for mac catalyst [14.0]
 
 Licensing options:
   --enable-gpl			allow building GPL libraries, created libs will be licensed under the GPLv3.0 [no]
@@ -61,15 +63,18 @@ Libraries:
   --enable-libxml2		build with libxml2 [no]
   --enable-opencore-amr		build with opencore-amr [no]
   --enable-openh264		build with openh264 [no]
+  --enable-openssl		build with openssl [no]
   --enable-opus			build with opus [no]
   --enable-sdl			build with sdl [no]
   --enable-shine		build with shine [no]
   --enable-snappy		build with snappy [no]
   --enable-soxr			build with soxr [no]
   --enable-speex		build with speex [no]
+  --enable-srt			build with srt [no]
   --enable-tesseract		build with tesseract [no]
   --enable-twolame		build with twolame [no]
   --enable-vo-amrwbenc		build with vo-amrwbenc [no]
+  --enable-zimg			build with zimg [no]
 
 GPL libraries:
   --enable-libvidstab		build with libvidstab [no]
@@ -77,6 +82,15 @@ GPL libraries:
   --enable-x264			build with x264 [no]
   --enable-x265			build with x265 [no]
   --enable-xvidcore		build with xvidcore [no]
+
+Custom libraries:
+  --enable-custom-library-[n]-name=value			name of the custom library []
+  --enable-custom-library-[n]-repo=value			git repository of the source code []
+  --enable-custom-library-[n]-repo-commit=value			git commit to download the source code from []
+  --enable-custom-library-[n]-repo-tag=value			git tag to download the source code from []
+  --enable-custom-library-[n]-package-config-file-name=value	package config file installed by the build script []
+  --enable-custom-library-[n]-ffmpeg-enable-flag=value	library name used in ffmpeg configure script to enable the library []
+  --enable-custom-library-[n]-license-file=value		licence file path relative to the library source folder []
 
 Advanced options:
   --reconf-LIBRARY		run autoreconf before building LIBRARY [no]
