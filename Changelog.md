@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 - Switches to shared/dynamic libraries on Apple platforms (`ios`, `macos`, `tvos`)
   - Drops support for building static (.a) libraries
   - Drops support for building universal (fat) binaries
+- Increases the minimum SDK version of LTS releases for Apple platforms
+  - Minimum `iOS` SDK is set to `10`, previously `9.3`
+  - Minimum `macOS` SDK is set to `10.12`, previously `10.11`
+  - Minimum `tvOS` SDK is set to `10.0`, previously `9.2`
 - API Changes
   - Replaces `ExecuteCallback` with session specific `CompleteCallback` types (`FFmpegSessionCompleteCallback`, `FFprobeSessionCompleteCallback`, `MediaInformationSessionCompleteCallback`)
   - `execute()` methods that accept `String[]` are renamed as `executeWithArguments()` on `Android`
