@@ -1,9 +1,4 @@
-
-
-
 The following table shows the versions of the libraries included in `v4.4` releases.
-
-Remember that some external libraries are not distributed in `FFmpegKit` binary packages. Their versions are denoted with `-` in the table.
 
 |        | v4.4 |
 | :----: | :----: |
