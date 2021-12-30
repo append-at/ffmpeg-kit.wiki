@@ -20,4 +20,4 @@ cmake gcc gperf texinfo yasm nasm bison autogen wget autopoint meson ninja
 
 **3.** Android builds require these additional packages.
 - **Android SDK Build Tools**
-- **Android NDK r22** or later with LLDB and CMake as shown in [Android NDK Guide](https://developer.android.com/ndk/guides)
+- **Android NDK r22b** or later with LLDB and CMake as shown in [Android NDK Guide](https://developer.android.com/ndk/guides)
