@@ -31,6 +31,7 @@ All notable changes to this project will be documented in this file.
 [#197](https://github.com/tanersener/ffmpeg-kit/issues/197), 
 [#205](https://github.com/tanersener/ffmpeg-kit/issues/205) and 
 [#241](https://github.com/tanersener/ffmpeg-kit/issues/241)
+- `v4.5.1-1` is released on Android to address [#292](https://github.com/tanersener/ffmpeg-kit/issues/292) (on `01-01-2022`)
 
 ## [v4.5](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5) - 18-09-2021
 - Includes `FFmpeg v4.5-dev-2008`
