@@ -13,6 +13,7 @@ All notable changes to this project will be documented in this file.
   - Minimum `tvOS` SDK is set to `10.0`, previously `9.2`
 - API Changes
   - Replaces `ExecuteCallback` with session specific `CompleteCallback` types (`FFmpegSessionCompleteCallback`, `FFprobeSessionCompleteCallback`, `MediaInformationSessionCompleteCallback`)
+  - Implements `execute()` methods on React Native and Flutter
   - `execute()` methods that accept `String[]` are renamed as `executeWithArguments()` on `Android`
   - `saf` protocol urls created by `FFmpegKit.getSafParameter` methods are no longer single-use. They can be re-used multiple times
   - New `FFmpegKit.getSafParameter` method that allows providing a custom open mode
@@ -28,8 +29,12 @@ All notable changes to this project will be documented in this file.
 [#187](https://github.com/tanersener/ffmpeg-kit/issues/187), 
 [#192](https://github.com/tanersener/ffmpeg-kit/issues/192), 
 [#196](https://github.com/tanersener/ffmpeg-kit/issues/196), 
-[#197](https://github.com/tanersener/ffmpeg-kit/issues/197), 
-[#205](https://github.com/tanersener/ffmpeg-kit/issues/205) and 
+[#197](https://github.com/tanersener/ffmpeg-kit/issues/197),
+[#199](https://github.com/tanersener/ffmpeg-kit/issues/199), 
+[#205](https://github.com/tanersener/ffmpeg-kit/issues/205),
+[#209](https://github.com/tanersener/ffmpeg-kit/issues/209), 
+[#221](https://github.com/tanersener/ffmpeg-kit/issues/221), 
+[#224](https://github.com/tanersener/ffmpeg-kit/issues/224) and 
 [#241](https://github.com/tanersener/ffmpeg-kit/issues/241)
 - `v4.5.1-1` is released on Android to address [#292](https://github.com/tanersener/ffmpeg-kit/issues/292) (on `01-01-2022`)
 
