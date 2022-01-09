@@ -9,6 +9,7 @@
      -  [iOS / macOS / tvOS API](https://tanersener.github.io/ffmpeg-kit/apple/html)
   -  [[Using]]
      -  [[Packages]]
+        - [[Libraries Not Included In Packages|External-Libraries-Not-Included-In-Packages]]
      -  [[LTS Releases|LTS-Releases]]
      -  [[Pipe Support|Pipe-Support]]
      -  [[Camera Support|Camera-Support]]
