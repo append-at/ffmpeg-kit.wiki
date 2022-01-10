@@ -24,8 +24,6 @@ using instructions below.
 **3.** Open your project in `Xcode` and drag & drop all frameworks from Finder's project folder into your project window inside `Xcode`.
 
 <img src="https://github.com/tanersener/ffmpeg-kit/blob/development/docs/assets/ios-framework/project.png" width="280">
-<p>
-<br/>
 
 - Make sure that `Framework Search Path` for `PROJECT_DIR` is set to `recursive` in `Xcode`
 - For `v4.5.1` and newer releases
@@ -35,6 +33,8 @@ using instructions below.
 - For `v4.5` and older releases
 
     - Validate that `ffmpeg-kit` frameworks listed under `General` -> `Frameworks, Libraries and Embedded Content` are not marked as `Embed & Sign`. The correct setting for them is `Do Not Embed`
+<p>
+<br/>
 
 **4.** Add `libbz2`, `libc++`, `libiconv`, `libz`, `AudioToolbox`, `AVKit`, `CoreAudio`, `CoreImage`, `CoreMedia`<sup>1</sup>, `OpenCL`, `VideoToolbox` and `Accelerate`<sup>2</sup> system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section.
 
