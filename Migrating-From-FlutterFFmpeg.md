@@ -1,4 +1,4 @@
-The following table shows how `flutter_ffmpeg` API methods can be migrated to `FFmpegKit`. 
+The following table shows how [flutter_ffmpeg](https://github.com/tanersener/flutter-ffmpeg) API methods can be migrated to `FFmpegKit`. 
 
 Please note that `FFmpegKit` provides multiple methods for the some of the `flutter_ffmpeg` functions.
 
@@ -6,8 +6,8 @@ Please note that `FFmpegKit` provides multiple methods for the some of the `flut
 
 |        | FFmpegKit | FFmpegKitConfig | Session |
 | :----: | :----: | :----: | :----: |
-| execute | executeAsync | asyncFFmpegExecute |  |
-| executeWithArguments | executeWithArgumentsAsync | asyncFFmpegExecute |  |
+| execute | execute | ffmpegExecute |  |
+| executeWithArguments | executeWithArguments | ffmpegExecute |  |
 | executeAsync | executeAsync | asyncFFmpegExecute |  |
 | executeAsyncWithArguments | executeWithArgumentsAsync | asyncFFmpegExecute |  |
 | cancel | cancel |  |  |
@@ -19,9 +19,9 @@ Please note that `FFmpegKit` provides multiple methods for the some of the `flut
 
 |        | FFprobeKit | FFmpegKitConfig |
 | :----: | :----: | :----: |
-| execute |  executeAsync | asyncFFprobeExecute |
-| executeWithArguments | executeWithArgumentsAsync | asyncFFprobeExecute |
-| getMediaInformation | getMediaInformationAsync | asyncGetMediaInformationExecute |
+| execute |  execute | ffprobeExecute |
+| executeWithArguments | executeWithArguments | ffprobeExecute |
+| getMediaInformation | getMediaInformation | getMediaInformationExecute |
 
 <h3>3. FlutterFFmpegConfig</h3>
 
