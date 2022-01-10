@@ -22,10 +22,17 @@ using instructions below.
 <br/>
 
 **3.** Open your project in `Xcode` and drag & drop all frameworks from Finder's project folder into your project window inside `Xcode`.
-- Make sure that `Framework Search Path` for `PROJECT_DIR` is set to `recursive` in `Xcode`
-- Validate that `ffmpeg-kit` frameworks listed under `General` -> `Frameworks, Libraries and Embedded Content` are not marked as `Embed & Sign`. The correct setting for them is `Do Not Embed`
 
 <img src="https://github.com/tanersener/ffmpeg-kit/blob/development/docs/assets/ios-framework/project.png" width="280">
+
+- Make sure that `Framework Search Path` for `PROJECT_DIR` is set to `recursive` in `Xcode`
+- For `v4.5.1` and newer releases
+
+    - Go to `Build Phases` -> `Embed Frameworks` and make sure that all `ffmpeg-kit` frameworks are listed there. Set destination to `Frameworks`, uncheck `Copy only when installing` and check `Code Sign On Copy` for all frameworks
+
+- For `v4.5` and older releases
+
+    - Validate that `ffmpeg-kit` frameworks listed under `General` -> `Frameworks, Libraries and Embedded Content` are not marked as `Embed & Sign`. The correct setting for them is `Do Not Embed`
 <p>
 <br/>
 
