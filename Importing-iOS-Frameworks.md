@@ -30,7 +30,7 @@ using instructions below.
 
     - Go to `Build Phases` -> `Embed Frameworks` and make sure that all `ffmpeg-kit` frameworks are listed there. Set destination to `Frameworks`, uncheck `Copy only when installing` and check `Code Sign On Copy` for all frameworks
 
-    - Go to `Build Phases` and add a `Run Script` in the end.
+    - Go to `Build Phases` and add a `Run Script` in the end
 
         - Use this for iOS targets
         
