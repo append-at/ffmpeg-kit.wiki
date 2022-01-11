@@ -32,13 +32,13 @@ using instructions below.
 
     - Go to `Build Phases` and add a `Run Script` in the end
 
-        - Use this for iOS targets
+        - Use this as shell source for iOS targets
         
         ```
         ${BUILT_PRODUCTS_DIR}/${FRAMEWORKS_FOLDER_PATH}/ffmpegkit.framework/strip-frameworks.sh
         ```
 
-        - Use this for Mac Catalyst targets
+        - Use this as shell source for Mac Catalyst targets
 
         ```
         ${BUILT_PRODUCTS_DIR}/${FRAMEWORKS_FOLDER_PATH}/ffmpegkit.framework/Resources/strip-frameworks.sh
