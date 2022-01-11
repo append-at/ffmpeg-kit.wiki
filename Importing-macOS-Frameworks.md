@@ -30,6 +30,12 @@ using instructions below.
 
     - Go to `Build Phases` -> `Embed Frameworks` and make sure that all `ffmpeg-kit` frameworks are listed there. Set destination to `Frameworks`, uncheck `Copy only when installing` and check `Code Sign On Copy` for all frameworks
 
+    - Go to `Build Phases`, add a `Run Script` in the end and use this as shell source
+        
+        ```
+        ${BUILT_PRODUCTS_DIR}/${FRAMEWORKS_FOLDER_PATH}/ffmpegkit.framework/Resources/strip-frameworks.sh
+        ```
+
 - For `v4.5` and older releases
 
     - Validate that `ffmpeg-kit` frameworks listed under `General` -> `Frameworks, Libraries and Embedded Content` are not marked as `Embed & Sign`. The correct setting for them is `Do Not Embed`
