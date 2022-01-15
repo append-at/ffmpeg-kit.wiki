@@ -1,6 +1,6 @@
 The following table shows how [react-native-ffmpeg](https://github.com/tanersener/react-native-ffmpeg) API methods can be migrated to `FFmpegKit`. 
 
-Please note that `FFmpegKit` provides multiple methods for the some of the `react-native-ffmpeg` functions.
+Please note that `FFmpegKit` provides multiple methods for some of the `react-native-ffmpeg` functions.
 
 <h3>1. RNFFmpeg</h3>
 
