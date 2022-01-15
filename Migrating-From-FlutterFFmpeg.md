@@ -1,6 +1,6 @@
 The following table shows how [flutter_ffmpeg](https://github.com/tanersener/flutter-ffmpeg) API methods can be migrated to `FFmpegKit`. 
 
-Please note that `FFmpegKit` provides multiple methods for the some of the `flutter_ffmpeg` functions.
+Please note that `FFmpegKit` provides multiple methods for some of the `flutter_ffmpeg` functions.
 
 <h3>1. FlutterFFmpeg</h3>
 
