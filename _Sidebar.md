@@ -25,6 +25,7 @@
      -  [[Android|Android]]
         - [[ProGuard|ProGuard-Configuration]]
         - [[C++ Dependency|Android-cpp-dependency]]
+        - [[Smart Exception Dependency|Smart-Exception-Dependency]]
         - [[Storage Access Framework|Storage-Access-Framework]]
         - [[Test Application|Android-Test-Application]]
            - [[Statistics|Android-Test-Application-Statistics]]
