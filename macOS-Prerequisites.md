@@ -5,11 +5,11 @@ autoconf automake libtool pkg-config curl git
 
 **2.** These optional packages should be installed only if you want to build corresponding external libraries.
 ```
-cmake gcc gperf texinfo yasm nasm bison autogen wget autopoint meson ninja ragel
+cmake gcc gperf texinfo yasm nasm bison autogen wget gettext meson ninja ragel
 ```
 
 - **autogen** required for libsndfile
-- **bison** > 2.4, **wget**, **autopoint** required for gnutls
+- **bison** > 2.4, **wget**, **gettext** required for gnutls
 - **cmake** > 3.9 required by libwebp and x265
 - **gcc** required by freetype and fribidi
 - **gperf** required by fontconfig
