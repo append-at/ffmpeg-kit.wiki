@@ -1,10 +1,12 @@
-The following table shows the versions of the libraries included in the latest release line, also the versions that build scripts on the active branches are configured to build.
+The following table shows the versions of the libraries included in the latest `native` release line. Also the versions that build scripts on the active branches are configured to build.
+
+Note that hybrid (`Flutter`, `React-Native`) plugins of `ffmpeg-kit` depend on the native libraries. To see the versions included in a hybrid plugin, find the native version they are depending on first.
 
 Refer to [[Versions v4.4|Versions-v4.4]] page for the versions of v4.4 releases.
 
 Remember that some external libraries are not distributed in `FFmpegKit` binary packages. Their versions are denoted with `-` in the table.
 
-|        | v4.5 | v4.5.1 | master | development |
+|        | v4.5 | v4.5.1 | main | development |
 | :----: | :----: | :----: | :----: | :----: |
 | [FFmpeg](https://github.com/tanersener/FFmpeg) | **v4.5-dev-2008** | **v4.5-dev-3393** | **v4.5-dev-3393** | **v4.5-dev-3393** |
 | [chromaprint](https://github.com/tanersener/chromaprint) | - | - | **v1.5.1** | **v1.5.1** |
