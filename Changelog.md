@@ -2,6 +2,13 @@ All notable changes to this project will be documented in this file.
 
 ## [development](https://github.com/tanersener/ffmpeg-kit/tree/development)
 
+## [React Native v4.5.2](https://github.com/tanersener/ffmpeg-kit/releases/tag/react.native.v4.5.2) - 25-05-2022
+- Based on `FFmpegKit` native `v4.5.1` releases
+- Includes `FFmpeg v4.5-dev-3393`
+- API Changes
+  - Implements `uninit()` method to clean up platform specific resources e.g. thread pools before application termination
+- Fixes issues [#311](https://github.com/tanersener/ffmpeg-kit/issues/311) and [#397](https://github.com/tanersener/ffmpeg-kit/issues/397)
+
 ## [v4.5.1](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5.1) - 30-12-2021
 - Includes `FFmpeg v4.5-dev-3393`
 - Switches to shared/dynamic libraries on Apple platforms (`ios`, `macos`, `tvos`)
