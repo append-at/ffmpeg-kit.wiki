@@ -50,3 +50,13 @@ System fonts on `Apple` platforms (`iOS`, `macOS`, `tvOS`) are stored under the 
 #### 7. Installing the LTS Versions on Flutter
 
 If you use the caret syntax to define the LTS version in `pubspec.yaml` e.g. `ffmpeg_kit_flutter: ^4.5.0-LTS`, `flutter pub get` may install the non-LTS version of the plugin. You can resolve this by not using the caret syntax and defining the exact LTS version in `pubspec.yaml`. 
+
+#### 8. UDP Streaming Support on Android
+
+`Android` doesn't support UDP streaming since its `pthreads` implementation lacks a few components required by `ffmpeg`'s `udp` module. When you try to initiate a new UDP connection `ffmpeg` will not transmit any UDP packets. It will only print the following message to the console and stop there.
+
+```
+[udp @ 0x5d0b3962] 'circular_buffer_size' option was set but it is not supported on this build (pthread support is required)
+```
+
+Unfortunately, there is no workaround for that. The only alternative is to use `tcp` by providing an extra flag e.g. `-rtsp_transport tcp`. 
