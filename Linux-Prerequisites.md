@@ -18,3 +18,6 @@ cmake gcc gperf texinfo yasm nasm bison autogen wget autopoint meson ninja-build
 - **ragel** required by harfbuzz
 - **texinfo** required by gmp on some platforms
 - **yasm** required for libvpx and x265 on some platforms
+
+
+- **libasound2-dev** required for alsa
