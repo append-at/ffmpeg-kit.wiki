@@ -7,9 +7,10 @@ clang llvm lld libclang-11-dev libstdc++6 autoconf automake libtool pkg-config c
 
 **2.** These optional packages should be installed only if you want to build corresponding external libraries.
 ```
-libasound2-dev libass-dev libchromaprint-dev libfontconfig1-dev libfreetype-dev libfribidi-dev libgmp-dev libgnutls28-dev libmp3lame-dev libopencore-amrnb-dev libopencore-amrwb-dev libopus-dev librubberband-dev libsdl2-dev libshine-dev libsnappy-dev libsoxr-dev libspeex-dev libtesseract-dev libtheora-dev libtwolame-dev libva-dev libvidstab-dev libvorbis-dev libvo-amrwbenc-dev libvpx-dev libv4l-dev libwebp-dev libxml2-dev libxvidcore-dev libx265-dev meson nasm ocl-icd-opencl-dev opencl-headers tcl zlib1g-dev
+cmake libasound2-dev libass-dev libchromaprint-dev libfontconfig1-dev libfreetype-dev libfribidi-dev libgmp-dev libgnutls28-dev libmp3lame-dev libopencore-amrnb-dev libopencore-amrwb-dev libopus-dev librubberband-dev libsdl2-dev libshine-dev libsnappy-dev libsoxr-dev libspeex-dev libtesseract-dev libtheora-dev libtwolame-dev libva-dev libvidstab-dev libvorbis-dev libvo-amrwbenc-dev libvpx-dev libv4l-dev libwebp-dev libxml2-dev libxvidcore-dev libx265-dev meson nasm ocl-icd-opencl-dev opencl-headers tcl zlib1g-dev
 ```
 
+- **cmake** required for libaom
 - **libasound2-dev** required for alsa
 - **libass-dev** required for libass
 - **libchromaprint-dev** required by chromaprint
