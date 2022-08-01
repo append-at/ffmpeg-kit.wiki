@@ -1,4 +1,6 @@
-**1.** The following packages are required by the build scripts.
+Note that the names of the Linux packages vary from distribution to distribution. The names given in this page are valid for Debian/Ubuntu. Some packages may have a different name if you are on another distribution.
+
+**1.** The following packages are required by the build scripts. 
 ```
 clang llvm lld libclang-11-dev libstdc++6 autoconf automake libtool pkg-config curl git doxygen
 ```
