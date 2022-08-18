@@ -28,7 +28,6 @@ Architectures:
 Libraries:
   --full			enables all external libraries
   --enable-linux-alsa		build with built-in alsa support [no]
-  --enable-linux-chromaprint	build with built-in chromaprint support [no]
   --enable-linux-fontconfig	build with built-in fontconfig support [no]
   --enable-linux-freetype	build with built-in freetype support [no]
   --enable-linux-fribidi	build with built-in fribidi support [no]
@@ -56,6 +55,7 @@ Libraries:
   --enable-linux-v4l2		build with built-in v4l2 support [no]
   --enable-linux-vo-amrwbenc	build with built-in vo-amrwbenc support [no]
   --enable-linux-zlib		build with built-in zlib support [no]
+  --enable-chromaprint		build with chromaprint support [no]
   --enable-dav1d		build with dav1d [no]
   --enable-kvazaar		build with kvazaar [no]
   --enable-libaom		build with libaom [no]
