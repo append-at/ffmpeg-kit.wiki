@@ -84,4 +84,5 @@
         -  [[Summary|License-Summary]]
         -  [[LGPL v3.0|License-LGPL-v3.0]]
         -  [[GPL v3.0|License-GPL-v3.0]]
+        -  [[Trademark]]
         -  [[Using FFmpegKit in Commercial Applications|Using-FFmpegKit-in-Commercial-Applications]]
