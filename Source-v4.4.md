@@ -1,4 +1,4 @@
-The following table includes the links of source code used to build each library included in `FFmpegKit v4.4` and `v4.4 LTS` native (`Android`, `iOS`, `macOS`, `tvOS`) releases.
+The following table includes the links of source code used to build each library included in `FFmpegKit v4.4` and `v4.4 LTS` releases.
 
 Scripts under the [scripts](https://github.com/tanersener/ffmpeg-kit/tree/v4.4/scripts) folder are used to compile the libraries.
 
@@ -52,9 +52,9 @@ Note that there are eight `FFmpegKit` packages published with releases and each 
 
 <br>
 
-`FFmpegKit v4.4` and `v4.4 LTS` native (`Android`, `iOS`, `macOS`, `tvOS`) releases don't enable external libraries listed below.
-But, build scripts included in the release, support compiling them. So, if you create a custom `FFmpegKit` build by
-enabling them, scripts will compile the source code from the following locations.
+Build scripts of `FFmpegKit v4.4` and `v4.4 LTS` releases don't enable external libraries listed below.
+But, they do support compiling them. So, if you create a custom `FFmpegKit` build by enabling them, scripts will download and 
+build the source code from the following locations.
 
 |                         Library                          |                           Source Code                           |
 |:--------------------------------------------------------:|:---------------------------------------------------------------:|
