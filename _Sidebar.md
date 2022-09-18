@@ -71,7 +71,7 @@
         -  [[Prerequisites|iOS-Prerequisites]]
         -  [[ios.sh]]
         -  [[Mac Catalyst|Mac-Catalyst]]
-     -  [[Linux (Alfa)|Building-Linux]]
+     -  [[Linux (Beta)|Building-Linux]]
         -  [[Prerequisites|Linux-Prerequisites]]
         -  [[linux.sh]]
      -  [[macOS|Building-on-Apple-Platforms]]
