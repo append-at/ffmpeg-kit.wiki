@@ -96,7 +96,7 @@ Below you can see how they are linked.
 
 And, the following table shows the library files included in `FFmpegKit` bundles.
 
-Notice that when `FFmpeg` is built as shared libraries, External Libraries are not put inside the bundles since they are statically linked and their object code is already inside the `FFmpeg` libraries.
+Notice that when `FFmpeg` is built as shared libraries, External and Supplementary Libraries are not put inside the bundles. Because, on all platforms except Linux, they are statically linked and their object code is already inside the `FFmpeg` libraries. And, on Linux, the source code of libraries that are statically linked is already inside `FFmpeg` libraries. And the ones that are dynamically linked are installed separately. Thus, we do not include them in `FFmpegKit` bundles on `Linux`.
 
 <table role="table">
 <thead>
@@ -105,35 +105,38 @@ Notice that when `FFmpeg` is built as shared libraries, External Libraries are n
 <th align="center">FFmpegKit</th>
 <th align="center">FFmpeg</th>
 <th align="center" colspan="2">External Libraries</th>
-<th align="center">Supplementary Libraries</th>
+<th align="center" colspan="2">Supplementary Libraries</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="center">Android</td>
-<td align="center">X</td>
-<td align="center">X</td>
+<td align="center">x</td>
+<td align="center">x</td>
 <td align="center" colspan="2">-</td>
-<td align="center">-</td>
+<td align="center" colspan="2">-</td>
 </tr>
 <tr>
 <td align="center" rowspan="2">Apple<br>(iOS, macOS, tvOS)</td>
-<td align="center" rowspan="2">X</td>
-<td align="center" rowspan="2">X</td>
+<td align="center" rowspan="2">x</td>
+<td align="center" rowspan="2">x</td>
 <td align="center">&gt;= v4.5.1</td>
 <td align="center">-</td>
-<td align="center" rowspan="2">-</td>
+<td align="center">&gt;= v4.5.1</td>
+<td align="center">-</td>
 </tr>
 <tr>
 <td align="center">&lt; v4.5.1</td>
-<td align="center">X</td>
+<td align="center">x</td>
+<td align="center">&lt; v4.5.1</td>
+<td align="center">x</td>
 </tr>
 <tr>
 <td align="center">Linux</td>
-<td align="center">X</td>
-<td align="center">X</td>
+<td align="center">x</td>
+<td align="center">x</td>
 <td align="center" colspan="2">-</td>
-<td align="center">-</td>
+<td align="center" colspan="2">-</td>
 </tr>
 </tbody>
 </table>
