@@ -52,6 +52,7 @@
         - [[Xcode Compatibility|Xcode-Compatibility]]
         - [[Multiple FFmpeg Implementations|Using-Multiple-FFmpeg-Implementations-In-The-Same-Application-on-Apple-Platforms]]
   -  [[Building]]
+     -  [[Libraries]]
      -  [[Logs]]
      -  [[Decreasing Binary Size|How-to-Decrease-Binary-Size]]
      -  [[Reconf Option]]
