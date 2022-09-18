@@ -77,9 +77,9 @@ And, below you can see how they are linked.
 <td align="center" rowspan="2">-</td>
 </tr>
 <tr>
-<td align="center">&lt; v4.5.1</td>
+<td align="center" style="white-space:nowrap">&lt; v4.5.1</td>
 <td align="center">Statically linked to FFmpeg</td>
-<td align="center">&lt; v4.5.1</td>
+<td align="center" style="white-space:nowrap">&lt; v4.5.1</td>
 <td align="center">Statically linked to External Libraries</td>
 </tr>
 <tr>
@@ -91,3 +91,10 @@ And, below you can see how they are linked.
 </tr>
 </tbody>
 </table>
+
+<br>
+
+`FFmpegKit` bundles published on [Github](https://github.com/tanersener/ffmpeg-kit/releases),
+ [Maven Central](https://search.maven.org), [CocoaPods](https://cocoapods.org), [pub](https://pub.dev) and [npm](https://www.npmjs.com) include the files of the libraries shown below.
+
+As it can be seen from the table, External Libraries are not packaged where FFmpeg is built as shared library.
