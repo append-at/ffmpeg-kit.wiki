@@ -47,7 +47,7 @@ Note that on `Apple` platforms the primary bundle format is `xcframeworks`/`fram
 
 <br/>
 
-And, below you can see how they are linked.
+Below you can see how they are linked.
 
 <table role="table">
 <thead>
@@ -94,7 +94,46 @@ And, below you can see how they are linked.
 
 <br>
 
-`FFmpegKit` bundles published on [Github](https://github.com/tanersener/ffmpeg-kit/releases),
- [Maven Central](https://search.maven.org), [CocoaPods](https://cocoapods.org), [pub](https://pub.dev) and [npm](https://www.npmjs.com) include the files of the libraries shown below.
+And, the following table shows the library files included in `FFmpegKit` bundles.
 
-As it can be seen from the table, External Libraries are not packaged where FFmpeg is built as shared library.
+Notice that when `FFmpeg` is built as shared libraries, External Libraries are not put inside the bundles since they are statically linked and their object code is already inside the `FFmpeg` libraries.
+
+<table role="table">
+<thead>
+<tr>
+<th align="center"></th>
+<th align="center">FFmpegKit</th>
+<th align="center">FFmpeg</th>
+<th align="center" colspan="2">External Libraries</th>
+<th align="center">Supplementary Libraries</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">Android</td>
+<td align="center">X</td>
+<td align="center">X</td>
+<td align="center" colspan="2">-</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center" rowspan="2">Apple<br>(iOS, macOS, tvOS)</td>
+<td align="center" rowspan="2">X</td>
+<td align="center" rowspan="2">X</td>
+<td align="center">&gt;= v4.5.1</td>
+<td align="center">-</td>
+<td align="center" rowspan="2">-</td>
+</tr>
+<tr>
+<td align="center">&lt; v4.5.1</td>
+<td align="center">X</td>
+</tr>
+<tr>
+<td align="center">Linux</td>
+<td align="center">X</td>
+<td align="center">X</td>
+<td align="center" colspan="2">-</td>
+<td align="center">-</td>
+</tr>
+</tbody>
+</table>
