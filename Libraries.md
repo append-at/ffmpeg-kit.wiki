@@ -1,6 +1,9 @@
 The following table shows the types of the libraries created by `FFmpegKit` build scripts and published in the `FFmpegKit` releases.
 
-Note that on `Apple` platforms the primary bundle format is `xcframeworks`/`frameworks`. Library types listed below are used to create them. Additionally, Supplementary Libraries are libraries that are required to build External Libraries.
+Notes:
+1. On `Apple` platforms, the primary bundle format is `xcframeworks`/`frameworks`. Library types listed below are used to create them
+2. On `Linux`, `FFmpeg` is linked with two types of External Libraries. First, with shared external libraries that are installed manually on the host system. And secondly, with static external libraries that are downloaded and built by `FFmpegKit` build scripts. The table below shows only the latter
+3. Supplementary Libraries are libraries that are required to build External Libraries
 
 <table role="table">
 <thead>
@@ -96,7 +99,7 @@ Below you can see how they are linked.
 
 And, the following table shows the library files included in `FFmpegKit` bundles.
 
-Notice that when `FFmpeg` is built as shared libraries, External and Supplementary Libraries are not put inside the bundles. Because, on all platforms except Linux, they are statically linked and their object code is already inside the `FFmpeg` libraries. And, on Linux, the source code of libraries that are statically linked is already inside `FFmpeg` libraries. And the ones that are dynamically linked are installed separately. Thus, we do not include them in `FFmpegKit` bundles on `Linux`.
+Notice that when `FFmpeg` is built as shared libraries, External and Supplementary Libraries are not put inside the bundles. Because, on all platforms except Linux, they are statically linked and their object code is already inside the `FFmpeg` libraries. And, on Linux, the source code of libraries that are statically linked is already inside `FFmpeg` libraries. And the ones that are dynamically linked are installed manually. Thus, we do not include them in `FFmpegKit` bundles on `Linux`.
 
 <table role="table">
 <thead>
