@@ -59,6 +59,7 @@ Below you can see how they are linked.
 <th align="center" colspan="2">FFmpegKit</th>
 <th align="center" colspan="2">FFmpeg</th>
 <th align="center">External Libraries</th>
+<th align="center">External Libraries On The Host</th>
 <th align="center">Supplementary Libraries</th>
 </tr>
 </thead>
@@ -69,6 +70,7 @@ Below you can see how they are linked.
 <td align="center" colspan="2">Statically linked to External Libraries</td>
 <td align="center">Statically linked to Supplementary Libraries</td>
 <td align="center">-</td>
+<td align="center">-</td>
 </tr>
 <tr>
 <td align="center" rowspan="2">Apple<br>(iOS, macOS, tvOS)</td>
@@ -78,6 +80,7 @@ Below you can see how they are linked.
 <td align="center">Dynamically linked to External Libraries</td>
 <td align="center" rowspan="2">Statically linked to Supplementary Libraries</td>
 <td align="center" rowspan="2">-</td>
+<td align="center" rowspan="2">-</td>
 </tr>
 <tr>
 <td align="center" style="white-space:nowrap">&lt; v4.5.1</td>
@@ -86,11 +89,15 @@ Below you can see how they are linked.
 <td align="center">Statically linked to External Libraries</td>
 </tr>
 <tr>
-<td align="center">Linux</td>
-<td align="center" colspan="2">Dynamically linked to FFmpeg</td>
+<td align="center" rowspan="2">Linux</td>
+<td align="center" colspan="2" rowspan="2">Dynamically linked to FFmpeg</td>
 <td align="center" colspan="2">Statically linked to External Libraries</td>
-<td align="center">Statically linked to Supplementary Libraries</td>
-<td align="center">-</td>
+<td align="center" rowspan="2">Statically linked to Supplementary Libraries</td>
+<td align="center" rowspan="2">-</td>
+<td align="center" rowspan="2">-</td>
+</tr>
+<tr>
+<td align="center" colspan="2">Dynamically linked to External Libraries on the Host</td>
 </tr>
 </tbody>
 </table>
