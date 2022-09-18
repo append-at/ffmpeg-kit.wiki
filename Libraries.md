@@ -45,10 +45,49 @@ Note that on `Apple` platforms the primary bundle format is `xcframeworks`/`fram
 </tbody>
 </table>
 
-And, here you can see how they are linked to each other.
+<br/>
 
-| | FFmpegKit | FFmpeg | External Libraries | Supplementary Libraries<br/>(libraries required by External Libraries) |
-| :----: | :----: | :----: | :----: | :----: |
-| Android | Dynamically linked to FFmpeg | Statically linked to External Libraries | Statically linked to Supplementary Libraries | - |
-| Apple<br/>(iOS, macOS, tvOS) | Dynamically linked to FFmpeg | Statically linked to External Libraries | Statically linked to Supplementary Libraries | - |
-| Linux |  Dynamically linked to FFmpeg | Statically linked to External Libraries | Statically linked to Supplementary Libraries | - |
+And, below you can see how they are linked.
+
+<table role="table">
+<thead>
+<tr>
+<th align="center"></th>
+<th align="center" colspan="2">FFmpegKit</th>
+<th align="center" colspan="2">FFmpeg</th>
+<th align="center">External Libraries</th>
+<th align="center">Supplementary Libraries</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">Android</td>
+<td align="center" colspan="2">Dynamically linked to FFmpeg</td>
+<td align="center" colspan="2">Statically linked to External Libraries</td>
+<td align="center">Statically linked to Supplementary Libraries</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center" rowspan="2">Apple<br>(iOS, macOS, tvOS)</td>
+<td align="center">&gt;= v4.5.1</td>
+<td align="center">Dynamically linked to FFmpeg</td>
+<td align="center">&gt;= v4.5.1</td>
+<td align="center">Dynamically linked to External Libraries</td>
+<td align="center" rowspan="2">Statically linked to Supplementary Libraries</td>
+<td align="center" rowspan="2">-</td>
+</tr>
+<tr>
+<td align="center">&lt; v4.5.1</td>
+<td align="center">Statically linked to FFmpeg</td>
+<td align="center">&lt; v4.5.1</td>
+<td align="center">Statically linked to External Libraries</td>
+</tr>
+<tr>
+<td align="center">Linux</td>
+<td align="center" colspan="2">Dynamically linked to FFmpeg</td>
+<td align="center" colspan="2">Statically linked to External Libraries</td>
+<td align="center">Statically linked to Supplementary Libraries</td>
+<td align="center">-</td>
+</tr>
+</tbody>
+</table>
