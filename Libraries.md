@@ -1,6 +1,6 @@
-The following table shows the library types created by `FFmpegKit` build scripts, which are also published in the `FFmpegKit` releases.
+The following table shows the types of the libraries created by `FFmpegKit` build scripts. Libraries published in the `FFmpegKit` releases also have the same types. 
 
-Note that on `Apple` platforms the primary bundle format is `xcframeworks`/`frameworks`. Library types listed below are used to create them.
+Note that on `Apple` platforms the primary bundle format is `xcframeworks`/`frameworks`. Library types listed below are used to create them. Additionally, Supplementary Libraries are libraries that are required to build External Libraries.
 
 <table role="table">
 <thead>
@@ -8,8 +8,8 @@ Note that on `Apple` platforms the primary bundle format is `xcframeworks`/`fram
 <th align="center"></th>
 <th align="center" colspan="2">FFmpegKit</th>
 <th align="center" colspan="2">FFmpeg</th>
-<th align="center">External Libraries</th>
-<th align="center">Supplementary Libraries<br>(libraries required by External Libraries)</th>
+<th align="center">External<br>Libraries</th>
+<th align="center">Supplementary<br>Libraries</th>
 </tr>
 </thead>
 <tbody>
