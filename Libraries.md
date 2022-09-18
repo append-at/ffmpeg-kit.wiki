@@ -2,7 +2,7 @@ The following table shows the types of the libraries created by `FFmpegKit` buil
 
 Notes:
 1. On `Apple` platforms, the primary bundle format is `xcframeworks`/`frameworks`. Library types listed below are used to create them
-2. On `Linux`, `FFmpeg` is linked with two types of External Libraries. First, with shared external libraries that are installed manually on the host system. And secondly, with static external libraries that are downloaded and built by `FFmpegKit` build scripts. The table below shows only the latter
+2. On `Linux`, `FFmpeg` is linked with two types of External Libraries. First, with static external libraries that are downloaded and built by `FFmpegKit` build scripts. And secondly, with shared external libraries that are installed manually on the host system. The table below shows only the former
 3. Supplementary Libraries are libraries that are required to build External Libraries
 
 <table role="table">
