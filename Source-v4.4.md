@@ -1,9 +1,9 @@
-The following table includes the links of source code used to build each library included in `FFmpegKit v4.4` and `v4.4 LTS` releases.
+The following table includes the source code links of all libraries included in `FFmpegKit v4.4` and `v4.4 LTS` releases.
 
-Scripts under the [scripts](https://github.com/tanersener/ffmpeg-kit/tree/v4.4/scripts) folder are used to compile the libraries.
+Build scripts in the [project root directory](https://github.com/tanersener/ffmpeg-kit/tree/v4.4) and under the [scripts](https://github.com/tanersener/ffmpeg-kit/tree/v4.4/scripts) folder are used to compile the libraries.
 
-Note that there are eight `FFmpegKit` packages published with releases and each package enables a different set of external libraries.
-[Packages](https://github.com/tanersener/ffmpeg-kit/wiki/Packages) page lists external libraries enabled in packages.
+Note that there are eight `FFmpegKit` packages published with releases. And, each package enables a different set of external libraries.
+See [Packages](https://github.com/tanersener/ffmpeg-kit/wiki/Packages) for the details.
 
 |                           Library                            |                                                                          Source Code                                                                          |
 |:------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------:|
