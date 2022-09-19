@@ -1,4 +1,4 @@
-Source code of `FFmpegKit`, `FFmpeg` and external libraries enabled within `FFmpeg` can be downloaded from this page.
+Source code of `FFmpegKit`, `FFmpeg` and external libraries enabled within `FFmpeg` can be downloaded from this section.
 
 Refer to sub-pages created for each release.
 
