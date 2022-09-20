@@ -1,3 +1,7 @@
-`FFmpegKit` is licensed under the `LGPL v3.0`. However, if source code is built using the optional `--enable-gpl` flag or prebuilt binaries with `-gpl` postfix are used, then `FFmpegKit` is subject to the `GPL v3.0` license.
+`FFmpegKit` library alone is licensed under the `LGPL v3.0`. 
 
-Refer to [Summary](https://github.com/tanersener/ffmpeg-kit/wiki/License-Summary) to see the licenses of external libraries.
+`FFmpegKit` bundles (`.aar` archives, `frameworks`, `xcframeworks`), which include both  `FFmpegKit` and `FFmpeg`libraries, are also licensed under the `LGPL v3.0`. However, if source code is built using the optional `--enable-gpl` flag or prebuilt binaries with `-gpl` postfix are used, then `FFmpegKit` bundles become the subject to the `GPL v3.0`. Because, `FFmpeg` is licensed under the `GPL v3.0` in those bundles. And that makes the whole bundle effectively subject to the `GPL v3.0`.
+
+`FFmpegKit` build scripts always configure `FFmpeg` with `--enable-version3` option. And never enable non-free libraries. Thus, `FFmpeg` libraries created by `FFmpegKit` are licensed under the `LGPL v3.0` by default. Only when `--enable-gpl` is provided they are subject to `GPL v3.0`.
+
+Refer to [Summary](https://github.com/tanersener/ffmpeg-kit/wiki/License-Summary) to see the licenses of all libraries.
