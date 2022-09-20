@@ -6,6 +6,8 @@ See [**v4.4**](Source-v4.4) for the source code of `FFmpegKit v4.4` and `v4.4 LT
 
 See [**v4.5**](Source-v4.5) for the source code of `FFmpegKit v4.5` and `v4.5 LTS` releases.
 
+See [**v4.5.1**](Source-v4.5.1) for the source code of `FFmpegKit v4.5.1` and `v4.5.1 LTS` releases.
+
 If you want to receive the source code on physical media submit your request to `open-source@arthenica.com` email address.
 
 Your request should include `FFmpegKit` version, `FFmpegKit` platform, your name, your company name, your mailing address, the phone number and the date you started using `FFmpegKit`.
