@@ -6,4 +6,5 @@ Trademarks used in the FFmpegKit documentation:
 - iOS is a trademark of Cisco
 - Linux is a registered trademark of Linus Torvalds
 - Ubuntu is a registered trademark of Canonical Ltd.
+- Unicode and the Unicode Logo are registered trademarks of Unicode, Inc. in the U.S. and other countries.
 - UNIX is a registered trademark of The Open Group
