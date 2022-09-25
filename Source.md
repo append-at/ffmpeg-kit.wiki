@@ -14,5 +14,5 @@ If you want to receive the source code on physical media submit your request to 
 
 Your request should include `FFmpegKit` version, `FFmpegKit` platform, your name, your company name, your mailing address, the phone number and the date you started using `FFmpegKit`.
 
-Note that we may charge you a fee to cover physical media printing and shipping costs. Your request must be sent with the first three years of the date you started using `FFmpegKit` with `GPLv3` license.
+Note that we may charge you a fee to cover physical media printing and shipping costs. Your request must be sent with the first three years of the date you started using `FFmpegKit` with `GPL v3.0` license.
 
