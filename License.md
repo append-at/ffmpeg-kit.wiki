@@ -4,4 +4,6 @@
 
 `FFmpegKit` build scripts always configure `FFmpeg` with `--enable-version3` option. And never enable non-free libraries. Thus, `FFmpeg` libraries created by `FFmpegKit` are licensed under the `LGPL v3.0` by default. Only when `--enable-gpl` is provided they become subject to `GPL v3.0`. That is how prebuilt binaries with `-gpl` postfix are compiled.
 
-Refer to [Summary](https://github.com/tanersener/ffmpeg-kit/wiki/License-Summary) to see the licenses of all libraries.
+Refer to [Licenses](Licenses) to see the licenses of all libraries. [Trademark](Trademark) lists the trademarks used in the `FFmpegKit` documentation.
+
+
