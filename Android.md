@@ -1,6 +1,6 @@
-1. Declare `mavenCentral` repository and add `FFmpegKit` dependency to your `build.gradle` in 
-   `ffmpeg-kit-<package name>` pattern. Use one of the `FFmpegKit` package names given in the 
-   project [README](https://github.com/tanersener/ffmpeg-kit).
+1. Declare `mavenCentral` repository and add `FFmpegKit` dependency to your `build.gradle` in
+   `ffmpeg-kit-<package name>` pattern. Use one of the `FFmpegKit` package names given in the
+   project [README](https://github.com/arthenica/ffmpeg-kit).
 
     ```gradle
     repositories {
@@ -34,7 +34,7 @@
     }
     ```
 
-3. Each `execute` call (sync or async) creates a new session. Access every detail about your execution from the 
+3. Each `execute` call (sync or async) creates a new session. Access every detail about your execution from the
    session created.
 
     ```java
@@ -150,29 +150,29 @@
         ```
 
 8. Convert Storage Access Framework (SAF) Uris into paths that can be read or written by `FFmpegKit`.
-   - Reading a file:
-  
-        ```java
-        Uri safUri = intent.getData();
-        String inputVideoPath = FFmpegKitConfig.getSafParameterForRead(requireContext(), safUri);
-        FFmpegKit.execute("-i " + inputVideoPath + " -c:v mpeg4 file2.mp4");
-        ```
-    
+    - Reading a file:
+
+         ```java
+         Uri safUri = intent.getData();
+         String inputVideoPath = FFmpegKitConfig.getSafParameterForRead(requireContext(), safUri);
+         FFmpegKit.execute("-i " + inputVideoPath + " -c:v mpeg4 file2.mp4");
+         ```
+
     - Writing to a file:
-  
+
         ```java
         Uri safUri = intent.getData();
         String outputVideoPath = FFmpegKitConfig.getSafParameterForWrite(requireContext(), safUri);
         FFmpegKit.execute("-i file1.mp4 -c:v mpeg4 " + outputVideoPath);
         ```
 
-   - Writing to a file in a custom mode.
+    - Writing to a file in a custom mode.
 
-       ```java
-       Uri safUri = intent.getData();
-       String path = FFmpegKitConfig.getSafParameter(requireContext(), safUri, "rw");
-       FFmpegKit.execute("-i file1.mp4 -c:v mpeg4 " + path);
-       ```
+        ```java
+        Uri safUri = intent.getData();
+        String path = FFmpegKitConfig.getSafParameter(requireContext(), safUri, "rw");
+        FFmpegKit.execute("-i file1.mp4 -c:v mpeg4 " + path);
+        ```
 
 9. Get previous `FFmpeg` and `FFprobe` sessions from session history.
 
