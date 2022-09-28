@@ -9,7 +9,7 @@ it will fail with the following error.
 Unable to find a suitable output format for 'cat'
 ```
 
-However `pipe:` protocol, or reading input from another `pipe` is still supported. You can still use the output of another process inside your `ffmpeg` and `ffprobe` commands. What you need to do is create a `named pipe` and feed it with the command output. 
+However `pipe:` protocol, or reading input from another `pipe` is still supported. You can still use the output of another process inside your `ffmpeg` and `ffprobe` commands. What you need to do is create a `named pipe` and feed it with the command output.
 
 `FFmpegKit` has a `registerNewFFmpegPipe` method on `FFmpegKitConfig` class to help you create new pipes. You can use it to create a new pipe use it as input or output in your commands.
 
@@ -50,4 +50,4 @@ It is possible to implement the same example on `iOS`, `macOS` and `tvOS`. `Obje
 
 In addition to standard `pipe` methods (`registerNewFFmpegPipe` and `closeFFmpegPipe`) available in all APIs, `FFmpegKit` plugins on `Flutter` and `React Native` have another `pipe` related method named `writeToPipe` to easily send data to pipes. It is implemented on `FFmpegKitConfig` class. You can use it instead of step #4 in the example.
 
-PS: All test applications in the [FFmpegKit Test](https://github.com/tanersener/ffmpeg-kit-test) repository include a PIPE tab, which demonstrates an example scenario similar to the one used in this page.
+PS: All test applications in the [FFmpegKit Test](https://github.com/arthenica/ffmpeg-kit-test) repository include a PIPE tab, which demonstrates an example scenario similar to the one used in this page.
