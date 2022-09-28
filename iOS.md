@@ -1,5 +1,5 @@
-1. Add `FFmpegKit` dependency to your `Podfile` in `ffmpeg-kit-<platform>-<package name>` pattern. Use one of the 
-   `FFmpegKit` package names given in the project [README](https://github.com/tanersener/ffmpeg-kit).
+1. Add `FFmpegKit` dependency to your `Podfile` in `ffmpeg-kit-<platform>-<package name>` pattern. Use one of the
+   `FFmpegKit` package names given in the project [README](https://github.com/arthenica/ffmpeg-kit).
 
     ```ruby
     pod 'ffmpeg-kit-ios-full', '~> 4.5.1'
@@ -99,7 +99,7 @@
     }
     ```
 
-   - Asynchronous
+    - Asynchronous
 
     ```objectivec
     [FFprobeKit executeAsync:ffmpegCommand withCompleteCallback:^(FFprobeSession* session) {
@@ -118,14 +118,14 @@
 
 7. Stop ongoing `FFmpeg` operations.
 
-   - Stop all executions
-       ```objectivec
-       [FFmpegKit cancel];
-       ```
-   - Stop a specific session
-       ```objectivec
-       [FFmpegKit cancel:sessionId];
-       ```
+    - Stop all executions
+        ```objectivec
+        [FFmpegKit cancel];
+        ```
+    - Stop a specific session
+        ```objectivec
+        [FFmpegKit cancel:sessionId];
+        ```
 
 8. Get previous `FFmpeg` and `FFprobe` sessions from session history.
 
