@@ -1,13 +1,13 @@
-The recommended method to install `ffmpeg-kit` in an `iOS` project is to use `Cocoapods`. 
-Adding `ffmpeg-kit` dependency to the project's `Podfile` and running `pod install` is enough to complete the installation. 
+The recommended method to install `ffmpeg-kit` in an `iOS` project is to use `Cocoapods`.
+Adding `ffmpeg-kit` dependency to the project's `Podfile` and running `pod install` is enough to complete the installation.
 `Cocoapods` will download necessary libraries and update the project files for you.
 
-If `Cocoapods` is not available, or you don't want to use `Cocoapods` in your project, you can install `iOS` frameworks 
+If `Cocoapods` is not available, or you don't want to use `Cocoapods` in your project, you can install `iOS` frameworks
 using instructions below.
 
 <br/>
 
-**1.** Download an `iOS` framework package from [Releases](https://github.com/tanersener/ffmpeg-kit/releases) page.
+**1.** Download an `iOS` framework package from [Releases](https://github.com/arthenica/ffmpeg-kit/releases) page.
 
 - Note that `Main` releases publish `xcframework` packages and `LTS` releases publish `framework` packages
 
@@ -17,13 +17,13 @@ using instructions below.
 
 **2.** Extract the zip package to a temporary location and copy all frameworks (directories with `.xcframework` or `.framework` extension) into your project folder.
 
-<img src="https://github.com/tanersener/ffmpeg-kit/blob/development/docs/assets/ios-framework/finder.png" width="435">
+<img src="https://github.com/arthenica/ffmpeg-kit/blob/development/docs/assets/ios-framework/finder.png" width="435">
 <p>
 <br/>
 
 **3.** Open your project in `Xcode` and drag & drop all frameworks from Finder's project folder into your project window inside `Xcode`.
 
-<img src="https://github.com/tanersener/ffmpeg-kit/blob/development/docs/assets/ios-framework/project.png" width="280">
+<img src="https://github.com/arthenica/ffmpeg-kit/blob/development/docs/assets/ios-framework/project.png" width="280">
 
 - Make sure that `Framework Search Path` for `PROJECT_DIR` is set to `recursive` in `Xcode`
 - For `v4.5.1` and newer releases
@@ -33,7 +33,7 @@ using instructions below.
     - Go to `Build Phases` and add a `Run Script` in the end
 
         - Use this as shell source for iOS targets
-        
+
         ```
         ${BUILT_PRODUCTS_DIR}/${FRAMEWORKS_FOLDER_PATH}/ffmpegkit.framework/strip-frameworks.sh
         ```
@@ -56,4 +56,4 @@ using instructions below.
 
 <sup>2</sup> - Required when `rubberband` is enabled
 
-<img src="https://github.com/tanersener/ffmpeg-kit/blob/development/docs/assets/ios-framework/system.png" width="480">
+<img src="https://github.com/arthenica/ffmpeg-kit/blob/development/docs/assets/ios-framework/system.png" width="480">
