@@ -17,4 +17,4 @@ The following conditions must be met based on the platform and the version you'r
 
 ### 2. Patents
 
-Refer to [Patents](https://github.com/tanersener/ffmpeg-kit/wiki/Patents) wiki page.
+Refer to [Patents](https://github.com/arthenica/ffmpeg-kit/wiki/Patents) wiki page.
