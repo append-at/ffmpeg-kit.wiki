@@ -7,7 +7,7 @@ using instructions below.
 
 <br/>
 
-**1.** Download a `macOS` framework package from [Releases](https://github.com/tanersener/ffmpeg-kit/releases) page.
+**1.** Download a `macOS` framework package from [Releases](https://github.com/arthenica/ffmpeg-kit/releases) page.
 
 - Note that `Main` releases publish `xcframework` packages and `LTS` releases publish `framework` packages
 
@@ -17,13 +17,13 @@ using instructions below.
 
 **2.** Extract the zip package to a temporary location and copy all frameworks (directories with `.xcframework` or `.framework` extension) into your project folder.
 
-<img src="https://github.com/tanersener/ffmpeg-kit/blob/development/docs/assets/macos-framework/finder.png" width="492">
+<img src="https://github.com/arthenica/ffmpeg-kit/blob/development/docs/assets/macos-framework/finder.png" width="492">
 <p>
 <br/>
 
 **3.** Open your project in `Xcode` and drag & drop all frameworks from Finder's project folder into your project window inside `Xcode`.
 
-<img src="https://github.com/tanersener/ffmpeg-kit/blob/development/docs/assets/ios-framework/project.png" width="280">
+<img src="https://github.com/arthenica/ffmpeg-kit/blob/development/docs/assets/ios-framework/project.png" width="280">
 
 - Make sure that `Framework Search Path` for `PROJECT_DIR` is set to `recursive` in `Xcode`
 - For `v4.5.1` and newer releases
@@ -31,7 +31,7 @@ using instructions below.
     - Go to `Build Phases` -> `Embed Frameworks` and make sure that all `ffmpeg-kit` frameworks are listed there. Set destination to `Frameworks`, uncheck `Copy only when installing` and check `Code Sign On Copy` for all frameworks
 
     - Go to `Build Phases`, add a `Run Script` in the end and use this as shell source
-        
+
         ```
         ${BUILT_PRODUCTS_DIR}/${FRAMEWORKS_FOLDER_PATH}/ffmpegkit.framework/Resources/strip-frameworks.sh
         ```
@@ -48,4 +48,4 @@ using instructions below.
 
 <sup>2</sup> - Required when `rubberband` is enabled
 
-<img src="https://github.com/tanersener/ffmpeg-kit/blob/development/docs/assets/macos-framework/system.png" width="362">
+<img src="https://github.com/arthenica/ffmpeg-kit/blob/development/docs/assets/macos-framework/system.png" width="362">
