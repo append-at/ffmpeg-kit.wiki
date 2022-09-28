@@ -1,5 +1,5 @@
 1. Add `FFmpegKit` dependency to your `Podfile` in `ffmpeg-kit-<platform>-<package name>` pattern. Use one of the 
-   `FFmpegKit` package names given in the project [README](https://github.com/tanersener/ffmpeg-kit).
+   `FFmpegKit` package names given in the project [README](https://github.com/arthenica/ffmpeg-kit).
 
     ```ruby
     pod 'ffmpeg-kit-macos-full', '~> 4.5.1'
