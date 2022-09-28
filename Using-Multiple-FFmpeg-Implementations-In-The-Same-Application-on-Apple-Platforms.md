@@ -2,7 +2,7 @@ On `iOS`, `macOS` and `tvOS`, `FFmpeg` inside `FFmpegKit` is packaged as a separ
 
 Below you can see the contents of `ffmpeg-kit-min` package published in `Cocoapods`. As you can see, there are 8 different frameworks inside the package. `ffmpegkit.xcframework` belongs to `FFmpegKit` and the other 7 frameworks belong to `FFmpeg`.
 
-<img src="https://github.com/tanersener/ffmpeg-kit/blob/development/docs/assets/ios-package/min.png" width="320">
+<img src="https://github.com/arthenica/ffmpeg-kit/blob/development/docs/assets/ios-package/min.png" width="320">
 
 You can use those 7 `FFmpeg` frameworks without `FFmpegKit`. But you can not use `FFmpegKit` framework alone because it depends on `FFmpeg`.
 
