@@ -3,7 +3,7 @@ scripts and packaged in `FFmpegKit` bundles below.
 
 Note that the build options provided during the compilation decide which
 libraries are packaged in an `FFmpegKit` bundle.
-[Packages](https://github.com/tanersener/ffmpeg-kit/wiki/Packages) page lists
+[Packages](https://github.com/arthenica/ffmpeg-kit/wiki/Packages) page lists
 the libraries that are included in `FFmpegKit` packages published by
 `FFmpegKit` releases.
 
