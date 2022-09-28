@@ -25,7 +25,7 @@ Top level build scripts (`android.sh`, `ios.sh`, `macos.sh` and `tvos.sh`) suppo
   ```
   ./macos.sh \
    --enable-custom-library-1-name=chromaprint \
-   --enable-custom-library-1-repo=https://github.com/tanersener/chromaprint \
+   --enable-custom-library-1-repo=https://github.com/arthenica/chromaprint \
    --enable-custom-library-1-repo-tag=v1.5.0 \
    --enable-custom-library-1-package-config-file-name=libchromaprint \
    --enable-custom-library-1-ffmpeg-enable-flag=chromaprint \
@@ -33,7 +33,7 @@ Top level build scripts (`android.sh`, `ios.sh`, `macos.sh` and `tvos.sh`) suppo
 
   ./android.sh \     
    --enable-custom-library-1-name=x265 \
-   --enable-custom-library-1-repo=https://github.com/tanersener/x265 \
+   --enable-custom-library-1-repo=https://github.com/arthenica/x265 \
    --enable-custom-library-1-repo-tag=3.4 \
    --enable-custom-library-1-package-config-file-name=x265 \
    --enable-custom-library-1-ffmpeg-enable-flag=libx265 \
