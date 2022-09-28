@@ -1,4 +1,4 @@
-`ffmpeg-kit` comes with a list of external libraries that can be enabled while building `ffmpeg` out of the box. 
+`ffmpeg-kit` build scripts come with a list of external libraries that can be enabled out of the box.
 
 However, `ffmpeg-kit` is not limited to those built-in libraries only. You can build `ffmpeg` with other libraries as well. You just to tell build scripts how they can be compiled. And they will do that for you.
 
