@@ -1,8 +1,8 @@
 ### 1. Android
 
-- Download the latest `ffmpeg-kit-<package>-<version>.aar` file from the [Releases](https://github.com/tanersener/ffmpeg-kit/releases) page and copy it under the `<Your Unity Project Name>/Assets/Plugins/Android` folder.
+- Download the latest `ffmpeg-kit-<package>-<version>.aar` file from the [Releases](https://github.com/arthenica/ffmpeg-kit/releases) page and copy it under the `<Your Unity Project Name>/Assets/Plugins/Android` folder.
 
-  - Please note that `Main` releases support API Level 24 and `LTS` releases support API Level 16.
+    - Please note that `Main` releases support API Level 24 and `LTS` releases support API Level 16.
 
 - `FFmpegKit` Android library depends on [smart-exception](https://github.com/tanersener/smart-exception) library. It must be imported as well. Go to the [Releases](https://github.com/tanersener/smart-exception/releases) page, find the latest release, download the `smart-exception-common-a.b.c.jar` and `smart-exception-java-a.b.c.jar` files and copy them under the `<Your Unity Project Name>/Assets/Plugins/Android` folder.
 
@@ -33,4 +33,4 @@
 
 Unity Cloud Build does support importing `Xcode frameworks`. So it should be possible to import `ffmpeg-kit` frameworks using the [Xcode frameworks](https://docs.unity3d.com/Manual/UnityCloudBuildXcodeFrameworks.html) guide. Unfortunately, it is not tested and documented yet.
 
-There are unofficial blogs about using `Cocoapods` under `Unity`. If you can make them work then you can import `ffmpeg-kit` by adding `ffmpeg-kit` dependency into your `Podfile` as described in [README](https://github.com/tanersener/ffmpeg-kit/tree/main/apple#31-objective-api).
+There are unofficial blogs about using `Cocoapods` under `Unity`. If you can make them work then you can import `ffmpeg-kit` by adding `ffmpeg-kit` dependency into your `Podfile` as described in [README](https://github.com/arthenica/ffmpeg-kit/tree/main/apple#31-objective-api).
