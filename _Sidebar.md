@@ -38,6 +38,7 @@
         - [[Test Application|iOS-Test-Application]]
         - [[Xcode Compatibility|Xcode-Compatibility]]
         - [[Multiple FFmpeg Implementations|Using-Multiple-FFmpeg-Implementations-In-The-Same-Application-on-Apple-Platforms]]
+     -  [[Linux]]
      -  [[macOS|macOS]]
         - [[Frameworks|Importing-macOS-Frameworks]]
         - [[Universal Binaries|Using-Universal-Binaries-on-macOS]]
