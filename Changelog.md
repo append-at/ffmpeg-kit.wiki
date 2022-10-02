@@ -12,6 +12,9 @@ All notable changes to this project will be documented in this file.
     - Renames all `getProperties` methods as `getProperty`
     - Renames `mediaProperties` inside `MediaInformation` as `formatProperties`, adds extra methods to get format properties
   - Fixes a bug in which old sessions were not deleted in `setSessionHistorySize` method
+- `Flutter` plugin changes
+  - Implements `AbstractSession.cancel()` method
+  - Runs `iOS` and `macOS` callbacks on the main queue
 - Build script changes
   - Adds builds scripts for the `Linux` platform (`x86_64` architecture)
   - Enables `openssl` on 32-bit `iOS` architectures
