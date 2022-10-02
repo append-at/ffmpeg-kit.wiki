@@ -2,6 +2,36 @@ All notable changes to this project will be documented in this file.
 
 ## [development](https://github.com/arthenica/ffmpeg-kit/tree/development)
 
+## [v5.1](https://github.com/arthenica/ffmpeg-kit/releases/tag/v5.1) - 29-09-2022
+- Includes `FFmpeg v5.1.2`
+- `FFmpegKit` library changes
+  - Implements `FFmpegKit` C++ API on `Linux` platform which is not distributed in releases
+  - Adds `create` methods to all session classes as the default method to create a new session
+  - Improves parsing in `FFprobeKit.getMediaInformation()` method. The method is more tolerant to warnings now
+  - Refactors `MediaInformation` classes
+    - Renames all `getProperties` methods as `getProperty`
+    - Renames `mediaProperties` inside `MediaInformation` as `formatProperties`, adds extra methods to get format properties
+  - Fixes a bug in which old sessions were not deleted in `setSessionHistorySize` method
+- Build script changes
+  - Adds builds scripts for the `Linux` platform (`x86_64` architecture)
+  - Enables `openssl` on 32-bit `iOS` architectures
+  - Upgrades `Android Gradle Plugin` to `7.3.0`
+  - Fixes building `gnutls` using `Xcode v13.3` or later
+  - Adds support for `Android NDK r24` and `r25`
+  - Bundles `c++_shared` when `chromaprint` is enabled
+  - Targets `API Level 31` on `Android`
+  - Removes auto-generated files from `VCS`
+- Uses the new versions of `cpu_features`, `dav1d`, `expat`, `fontconfig`, `freetype`, `fribidi`, `harfbuzz`, `libjpeg-turbo`, `libaom`, `libpng`, `libvpx`, `libwebp`, `libxml2`, `nettle`, `opencore-amr`, `openh264`, `openssl`, `speex`, `srt`, `x264` and `zimg`
+- Fixes issues [#311](https://github.com/arthenica/ffmpeg-kit/issues/311),
+[#323](https://github.com/arthenica/ffmpeg-kit/issues/323),
+[#394](https://github.com/arthenica/ffmpeg-kit/issues/394),
+[#443](https://github.com/arthenica/ffmpeg-kit/issues/443),
+[#472](https://github.com/arthenica/ffmpeg-kit/issues/472),
+[#530](https://github.com/arthenica/ffmpeg-kit/issues/530),
+[#531](https://github.com/arthenica/ffmpeg-kit/issues/531),
+[#546](https://github.com/arthenica/ffmpeg-kit/issues/546) and
+[#571](https://github.com/arthenica/ffmpeg-kit/issues/571)
+
 ## [React Native v4.5.2](https://github.com/tanersener/ffmpeg-kit/releases/tag/react.native.v4.5.2) - 25-05-2022
 - Based on `FFmpegKit` native `v4.5.1` releases
 - Includes `FFmpeg v4.5-dev-3393`
