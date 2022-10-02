@@ -29,7 +29,8 @@ All notable changes to this project will be documented in this file.
 [#472](https://github.com/arthenica/ffmpeg-kit/issues/472),
 [#530](https://github.com/arthenica/ffmpeg-kit/issues/530),
 [#531](https://github.com/arthenica/ffmpeg-kit/issues/531),
-[#546](https://github.com/arthenica/ffmpeg-kit/issues/546) and
+[#546](https://github.com/arthenica/ffmpeg-kit/issues/546),
+[#552](https://github.com/arthenica/ffmpeg-kit/issues/552) and
 [#571](https://github.com/arthenica/ffmpeg-kit/issues/571)
 
 ## [React Native v4.5.2](https://github.com/tanersener/ffmpeg-kit/releases/tag/react.native.v4.5.2) - 25-05-2022
