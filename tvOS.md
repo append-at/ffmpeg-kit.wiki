@@ -2,7 +2,7 @@
    `FFmpegKit` package names given in the project [README](https://github.com/arthenica/ffmpeg-kit).
 
     ```ruby
-    pod 'ffmpeg-kit-tvos-full', '~> 4.5.1'
+    pod 'ffmpeg-kit-tvos-full', '~> 5.1'
     ```
 
 2. Execute synchronous `FFmpeg` commands.
