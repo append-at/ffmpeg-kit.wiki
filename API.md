@@ -4,4 +4,6 @@ Use sidebar to navigate native API documentation.
 
 **Android Native API** is the `C` API used internally by the `Android` API
 
-**iOS / macOS / tvOS API** is `FFmpegKit` `Objective-C` API that comes in each platform library with references to the `C` API used internally
+**iOS / macOS / tvOS API** is the `FFmpegKit` `Objective-C` API that comes in each `Apple` platform library 
+
+**Linux API** is the `FFmpegKit` `C++` API that is provided by the `FFmpegKit` `Linux` library
