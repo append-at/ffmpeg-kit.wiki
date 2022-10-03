@@ -42,6 +42,6 @@ Top level build scripts (`android.sh`, `ios.sh`, `linux.sh`, `macos.sh` and `tvo
    --enable-gpl
   ```
 
-  2) The second step is to provide the compile script. It must be created under `scripts/android` for Android and under `scripts/apple` for Apple platforms. It's name must be in the form of `name.sh`. Where the `name` is the same `name` given in the `--enable-custom-library-[n]-name` option passed. That's it. 
+  2) The second step is to provide the compile script. It must be created under the `scripts/android` folder for Android, under the `scripts/linux` folder for Linux and under the `scripts/apple` folder for the Apple platforms. It's name must be in the form of `name.sh`. Where the `name` is the same `name` given in the `--enable-custom-library-[n]-name` option passed. That's it. 
 
-You can look and copy the compile scripts we have for the built-in libraries under the `scripts/android` and `scripts/apple` folders. They will show you the general syntax and environment variables we're using in each platform.
+You can look and copy the compile scripts we have for the built-in libraries under the `scripts/android`, `scripts/linux` and `scripts/apple` folders. They will show you the general syntax and environment variables we're using in each platform.
