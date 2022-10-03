@@ -10,7 +10,7 @@ If you don't enable any of them, your package will have the minimum size, just a
 Sometimes, not enabling unused external libraries is not enough, and you may want to decrease binary size further.
 You can achieve that by modifying `FFmpeg` components enabled.
 
-Two files, [ffmpeg.sh](https://github.com/arthenica/ffmpeg-kit/blob/main/scripts/android/ffmpeg.sh) for `Android` and
+Three files, [ffmpeg.sh](https://github.com/arthenica/ffmpeg-kit/blob/main/scripts/android/ffmpeg.sh) for `Android`, [ffmpeg.sh](https://github.com/arthenica/ffmpeg-kit/blob/main/scripts/linux/ffmpeg.sh) for `Linux` and
 [ffmpeg.sh](https://github.com/arthenica/ffmpeg-kit/blob/main/scripts/apple/ffmpeg.sh) for `Apple` platforms,
 under the `scripts` folder defines which `FFmpeg` components are enabled for each platform respectively.
 Current versions of these scripts do not modify default components and only disable features/devices not available on
