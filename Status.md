@@ -1,4 +1,4 @@
-`main` branch includes the source code of the latest published release `v4.5.1`.
+`main` branch includes the source code of the latest published release `v5.1`.
 
 `development` is the current development branch for native platforms (`Android`, `Apple` platforms and `Linux`). It contains unreleased changes and the new features planned for the next native release.
 
