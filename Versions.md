@@ -4,6 +4,8 @@ Note that hybrid (`Flutter`, `React-Native`) plugins of `ffmpeg-kit` depend on t
 
 Refer to [[Versions v4.4|Versions-v4.4]] page for the versions of v4.4 releases.
 
+Refer to [[Versions v4.5.x|Versions-v4.5.x]] page for the versions of v4.5.x releases.
+
 Remember that some external libraries are not distributed in `FFmpegKit` binary packages. Their versions are denoted with `-` in the table.
 
 |        | v4.5 | v4.5.1 | main | development |
