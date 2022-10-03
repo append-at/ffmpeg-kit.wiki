@@ -2,7 +2,7 @@
 
 However, `ffmpeg-kit` is not limited to those built-in libraries only. You can build `ffmpeg` with other libraries as well. You just to tell build scripts how they can be compiled. And they will do that for you.
 
-Top level build scripts (`android.sh`, `ios.sh`, `macos.sh` and `tvos.sh`) support optional flags to pass that information. 
+Top level build scripts (`android.sh`, `ios.sh`, `linux.sh`, `macos.sh` and `tvos.sh`) support optional flags to pass that information. 
 
 1) First, the following flags must be provided to build a custom library. All of them are mandatory except `repo-commit` and `repo-tag`. Those two are interchangeable. Providing only one of them is sufficient. You can build more than one custom library as well.
 
