@@ -1,5 +1,7 @@
 The following table shows the versions of the libraries included in `v4.5.x` releases.
 
+Note that `FFmpegKit React Native v4.5.2` release is based on `v4.5.1` native release and uses the versions listed below.
+
 
 |        | v4.5 | v4.5.1 |
 | :----: | :----: | :----: |
