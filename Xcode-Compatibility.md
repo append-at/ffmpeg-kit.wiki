@@ -4,6 +4,8 @@ The following table shows each `FFmpegKit` release and which Xcode release is us
 
 |  FFmpegKit | Xcode | Minimum iOS SDK | Minimum macOS SDK | Minimum tvOS SDK |
 | :----: | :----: | :----: | :----: | :----: |
+| [5.1](https://github.com/arthenica/ffmpeg-kit/releases/tag/v5.1) | 13.4.1 | 12.1 | 10.15 | 11.0 |
+| [5.1.LTS](https://github.com/arthenica/ffmpeg-kit/releases/tag/v5.1.LTS) | 13.4.1 | 10 | 10.12 | 10.0 |
 | [4.5.1](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5.1) | 13.2.1 | 12.1 | 10.15 | 11.0 |
 | [4.5.1.LTS](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5.1.LTS) | 13.2.1 | 10 | 10.12 | 10.0 |
 | [4.5](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5) | 12.4 | 12.1 | 10.15 | 11.0 |
