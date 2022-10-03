@@ -25,7 +25,8 @@ All notable changes to this project will be documented in this file.
   - Targets `API Level 31` on `Android`
   - Removes auto-generated files from `VCS`
 - Uses the new versions of `cpu_features`, `dav1d`, `expat`, `fontconfig`, `freetype`, `fribidi`, `harfbuzz`, `libjpeg-turbo`, `libaom`, `libpng`, `libvpx`, `libwebp`, `libxml2`, `nettle`, `opencore-amr`, `openh264`, `openssl`, `speex`, `srt`, `x264` and `zimg`
-- Fixes issues [#311](https://github.com/arthenica/ffmpeg-kit/issues/311),
+- Fixes issues [#3](https://github.com/arthenica/ffmpeg-kit/issues/3),
+[#311](https://github.com/arthenica/ffmpeg-kit/issues/311),
 [#323](https://github.com/arthenica/ffmpeg-kit/issues/323),
 [#394](https://github.com/arthenica/ffmpeg-kit/issues/394),
 [#443](https://github.com/arthenica/ffmpeg-kit/issues/443),
