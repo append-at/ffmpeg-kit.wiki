@@ -7,6 +7,7 @@
      -  [Android API](https://arthenica.github.io/ffmpeg-kit/android/javadoc)
      -  [Android Native API](https://arthenica.github.io/ffmpeg-kit/android/doc/html) 
      -  [iOS / macOS / tvOS API](https://arthenica.github.io/ffmpeg-kit/apple/html)
+     -  [Linux API](https://arthenica.github.io/ffmpeg-kit/linux/html)
   -  [[Using]]
      -  [[Packages]]
         - [[Libraries Not Included In Packages|External-Libraries-Not-Included-In-Packages]]
