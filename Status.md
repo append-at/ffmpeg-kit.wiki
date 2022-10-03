@@ -2,7 +2,7 @@
 
 `development` is the current development branch for native platforms (`Android`, `Apple` platforms and `Linux`). It contains unreleased changes and the new features planned for the next native release.
 
-`development-react-native` is specific to `react-native` only and includes all unreleased updates for `react-native` platform.
+`development-react-native` is specific to `react-native` only and includes all unreleased updates for the `react-native` platform.
 
 Similarly, `development-flutter` is specific to `flutter` and includes all future updates for `flutter`.
 
