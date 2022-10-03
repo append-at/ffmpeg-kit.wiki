@@ -1,10 +1,11 @@
-There are four build scripts in the project root; `android.sh` for Android, `ios.sh` for iOS , `macos.sh` for macOS and `tvos.sh` for tvOS.
+There are five build scripts in the project root; `android.sh` for Android, `ios.sh` for iOS , `linux.sh` for Linux , `macos.sh` for macOS and `tvos.sh` for tvOS.
 
 Use these scripts to build `FFmpegKit` for each platform. For Android, you will also need to set `ANDROID_SDK_ROOT` and `ANDROID_NDK_ROOT` environment variables. After a successful build, compiled `FFmpeg` and `FFmpegKit` libraries can be found under the `prebuilt` directory.
 
-All three scripts support additional options and can be customized to enable/disable specific external libraries and/or architectures. Please refer to wiki pages of
+All five scripts support additional options and can be customized to enable/disable specific external libraries and/or architectures. Please refer to wiki pages of
 [android.sh](https://github.com/arthenica/ffmpeg-kit/wiki/android.sh),
 [ios.sh](https://github.com/arthenica/ffmpeg-kit/wiki/ios.sh),
+[linux.sh](https://github.com/arthenica/ffmpeg-kit/wiki/linux.sh),
 [macos.sh](https://github.com/arthenica/ffmpeg-kit/wiki/macos.sh) and
 [tvos.sh](https://github.com/arthenica/ffmpeg-kit/wiki/tvos.sh) to see all available build options.
 
@@ -18,6 +19,11 @@ export ANDROID_NDK_ROOT=<Android NDK Path>
 ##### iOS
 ```
 ./ios.sh
+```
+
+##### Linux
+```
+./linux.sh
 ```
 
 ##### macOS
