@@ -48,6 +48,7 @@ Below you can see which external libraries and system libraries/frameworks are e
 </tbody>
 </table>
 
+ - `FFmpegKit` does not publish any packages for the `Linux` platform
  - `AVFoundation` is not available on `tvOS`
  - `VideoToolbox` is not available on LTS releases of `iOS` and `tvOS`
  - `zimg` is supported since `v4.5.1`
