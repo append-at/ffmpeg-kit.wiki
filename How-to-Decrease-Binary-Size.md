@@ -47,10 +47,10 @@ options to disable all `FFmpeg` components and enable only necessary ones (`scal
 
 ### Hybrid Plugins (Flutter, React Native)
 
-Hybrid plugins of `FFmpegKit` use the binaries of native `FFmpegKit` platform (`Android`, `iOS`, `macOS`) releases. To decrease their size, the size of native `FFmpegKit` binary they depend on must be decreased.
+Hybrid plugins of `FFmpegKit` use the binaries of native `FFmpegKit` platform (`Android`, `iOS`, `macOS`) releases. To decrease their size, the size of the native `FFmpegKit` binary they depend on must be decreased.
 
 1. Top level build scripts we have for native `FFmpegKit` platforms (`android.sh`, `ios.sh`, `macos.sh`, `tvos.sh`) must be used to build a custom native `FFmpegKit` binary.
 
    [Building](https://github.com/arthenica/ffmpeg-kit/wiki/Building) section of the wiki explains how to use those scripts and the first part of this page shows how unused `ffmpeg` components can be disabled.
 
-2. After that, the hybrid plugin must be cloned and native `FFmpegKit` dependency it has must be replaced with the custom library built.
+2. After that, the hybrid plugin must be cloned and the dependencies inside the platform specific build files (`build.gradle`, `Podfile`) of the hybrid plugin must be modified. Public native `FFmpegKit` dependency must be replaced with the custom `FFmpegKit` library built locally.
