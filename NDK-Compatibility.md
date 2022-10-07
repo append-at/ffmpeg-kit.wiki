@@ -13,5 +13,4 @@ The following table shows each `FFmpegKit` release and which NDK release is used
 | [4.4](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.4) | r22 | Linux 64-bit (x86)<br>Mac |
 | [4.4.LTS](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.4.LTS) | r22 | Linux 64-bit (x86)<br>Mac |
 
-Note that building `FFmpegKit` Android library on `Windows` is not officially supported. Therefore, we do not test
-the scripts there. If you use `Windows` as host you may receive build errors.
+Note that building `FFmpegKit` Android library on `Windows` is not officially supported. The last time we tried, some external libraries were not compatible with `Windows Subsystem for Linux`. And, the effort needed to patch & maintain them was big. Furthermore, there wasn't a standard package manager on `Windows`. Even installing [prerequisites](https://github.com/arthenica/ffmpeg-kit/wiki/Android-Prerequisites) we have for Android was  a problem. Therefore, we decided against supporting it. If you use `Windows` as host you may receive build errors.
