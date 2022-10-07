@@ -1,14 +1,17 @@
-`FFmpegKit` releases are built and tested with the latest [Android NDK](https://developer.android.com/ndk) available at that time. 
+`FFmpegKit` releases are built and tested with the latest [Android NDK](https://developer.android.com/ndk) available at that time.
 
 The following table shows each `FFmpegKit` release and which NDK release is used to build and test that release. See [#292](https://github.com/arthenica/ffmpeg-kit/issues/292) if you are using `r23` or later.
 
-|  FFmpegKit | Android NDK |
-| :----: | :----: |
-| [5.1](https://github.com/arthenica/ffmpeg-kit/releases/tag/v5.1) | r22b<br/>r23c<br/>r24<br/>r25b |
-| [5.1.LTS](https://github.com/arthenica/ffmpeg-kit/releases/tag/v5.1.LTS) | r22b<br/>r23c<br/>r24<br/>r25b |
-| [4.5.1](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5.1) | r22b<br/>r23b |
-| [4.5.1.LTS](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5.1.LTS) | r22b<br/>r23b |
-| [4.5](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5) | r21e<br/>r22b<br/>r23 |
-| [4.5.LTS](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5.LTS) | r21e<br/>r22b<br/>r23 |
-| [4.4](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.4) | r22 |
-| [4.4.LTS](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.4.LTS) | r22 |
+|  FFmpegKit | Android NDK |           Host            |
+| :----: | :----: |:-------------------------:|
+| [5.1](https://github.com/arthenica/ffmpeg-kit/releases/tag/v5.1) | r22b<br/>r23c<br/>r24<br/>r25b | Linux 64-bit (x86)<br>Mac |
+| [5.1.LTS](https://github.com/arthenica/ffmpeg-kit/releases/tag/v5.1.LTS) | r22b<br/>r23c<br/>r24<br/>r25b | Linux 64-bit (x86)<br>Mac |
+| [4.5.1](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5.1) | r22b<br/>r23b | Linux 64-bit (x86)<br>Mac |
+| [4.5.1.LTS](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5.1.LTS) | r22b<br/>r23b | Linux 64-bit (x86)<br>Mac |
+| [4.5](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5) | r21e<br/>r22b<br/>r23 | Linux 64-bit (x86)<br>Mac |
+| [4.5.LTS](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5.LTS) | r21e<br/>r22b<br/>r23 | Linux 64-bit (x86)<br>Mac |
+| [4.4](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.4) | r22 | Linux 64-bit (x86)<br>Mac |
+| [4.4.LTS](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.4.LTS) | r22 | Linux 64-bit (x86)<br>Mac |
+
+Note that building `FFmpegKit` Android library on `Windows` is not officially supported. Therefore, we do not test
+the scripts there. If you use `Windows` as host you may receive build errors.
