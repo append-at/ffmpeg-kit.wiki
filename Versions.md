@@ -11,7 +11,7 @@ Remember that some external libraries are not distributed in `FFmpegKit` binary 
 
 |        |        v5.1         | main | development |
 | :----: | :----: |:--------------------:| :----: |
-| [FFmpeg](https://github.com/arthenica/FFmpeg) | **v5.1.2** | **v5.1.2** | **v5.1.2** |
+| [FFmpeg](https://github.com/arthenica/FFmpeg) | **v5.1.2** | **v5.1.2** | **n5.2-dev-1381-g65f96a965a** |
 | [chromaprint](https://github.com/arthenica/chromaprint) | - | **v1.5.1** | **v1.5.1** |
 | [cpu-features](https://github.com/arthenica/cpu_features) | **v0.7.0** | **v0.7.0** | **v0.7.0** |
 | [dav1d](https://github.com/arthenica/dav1d) | **1.0.0** | **1.0.0** | **1.0.0** |
