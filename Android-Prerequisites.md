@@ -5,7 +5,7 @@ autoconf automake libtool pkg-config curl git doxygen nasm
 
 **2.** These optional packages should be installed only if you want to build corresponding external libraries.
 ```
-cmake gcc gperf texinfo yasm bison autogen wget autopoint meson ninja ragel
+cmake gcc gperf texinfo yasm bison autogen wget autopoint meson ninja ragel groff gtk-doc-tools libtasn1-1
 ```
 
 - **autogen** required for libsndfile
@@ -13,6 +13,9 @@ cmake gcc gperf texinfo yasm bison autogen wget autopoint meson ninja ragel
 - **cmake** > 3.9 required by libwebp and x265
 - **gcc** required by freetype and fribidi
 - **gperf** required by fontconfig
+- **groff** required by libiconv
+- **gtk-doc-tools** required by gnutls
+- **libtasn1-1** required by gnutls
 - **meson** > 0.56, **ninja** for dav1d
 - **ragel** required by harfbuzz
 - **texinfo** required by gmp on some platforms
@@ -20,4 +23,4 @@ cmake gcc gperf texinfo yasm bison autogen wget autopoint meson ninja ragel
 
 **3.** Android builds require these additional packages.
 - **Android SDK Build Tools**
-- **Android NDK r22b** or later with LLDB and CMake as shown in [Android NDK Guide](https://developer.android.com/ndk/guides) (See [#292](https://github.com/arthenica/ffmpeg-kit/issues/292) if you want to use NDK r23b)
+- **Android NDK r22b** or later with LLDB and CMake as shown in [Android NDK Guide](https://developer.android.com/ndk/guides) (See [#292](https://github.com/arthenica/ffmpeg-kit/issues/292) if you want to use NDK r23b or ltaer)
