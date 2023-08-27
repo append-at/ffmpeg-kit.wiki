@@ -5,7 +5,7 @@ autoconf automake libtool pkg-config curl git doxygen nasm
 
 **2.** These optional packages should be installed only if you want to build corresponding external libraries.
 ```
-cmake gcc gperf texinfo yasm bison autogen wget gettext meson ninja ragel
+cmake gcc gperf texinfo yasm bison autogen wget gettext meson ninja ragel gtk-doc libtasn1
 ```
 
 - **autogen** required for libsndfile
@@ -13,6 +13,8 @@ cmake gcc gperf texinfo yasm bison autogen wget gettext meson ninja ragel
 - **cmake** > 3.9 required by libwebp and x265
 - **gcc** required by freetype and fribidi
 - **gperf** required by fontconfig
+- **gtk-doc** required by gnutls
+- **libtasn1** required by gnutls
 - **meson** > 0.56, **ninja** for dav1d
 - **ragel** required by harfbuzz
 - **texinfo** required by gmp on some platforms
