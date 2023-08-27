@@ -5,7 +5,7 @@ autoconf automake libtool pkg-config curl git doxygen nasm
 
 **2.** These optional packages should be installed only if you want to build corresponding external libraries.
 ```
-cmake gcc gperf texinfo yasm bison autogen wget gettext meson ninja ragel
+cmake gcc gperf texinfo yasm bison autogen wget gettext meson ninja ragel gtk-doc libtasn1
 ```
 
 - **autogen** required for libsndfile
@@ -17,6 +17,8 @@ cmake gcc gperf texinfo yasm bison autogen wget gettext meson ninja ragel
 - **ragel** required by harfbuzz
 - **texinfo** required by gmp on some platforms
 - **yasm** required for libvpx and x265 on some platforms
+- **gtk-doc** required by gnutls
+- **libtasn1** required by gnutls
 
 **3.** macOS builds require these additional packages.
 - **Xcode 8.0** or later
