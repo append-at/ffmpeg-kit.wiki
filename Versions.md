@@ -6,12 +6,14 @@ Refer to [[Versions v4.4|Versions-v4.4]] page for the versions of v4.4 releases.
 
 Refer to [[Versions v4.5.x|Versions-v4.5.x]] page for the versions of v4.5.x releases.
 
+Refer to [[Versions v5.1|Versions-v5.1]] page for the versions of v5.1 releases.
+
 Remember that some external libraries are not distributed in `FFmpegKit` binary packages. Their versions are denoted with `-` in the table.
 
 
-|        |        v5.1         | main | development |
+|        |        v6.0         | main | development |
 | :----: | :----: |:--------------------:| :----: |
-| [FFmpeg](https://github.com/arthenica/FFmpeg) | **v5.1.2** | **v5.1.2** | **n5.2-dev-1381-g65f96a965a** |
+| [FFmpeg](https://github.com/arthenica/FFmpeg) | **v6.0** | **v6.0** | **v6.0** |
 | [chromaprint](https://github.com/arthenica/chromaprint) | - | **v1.5.1** | **v1.5.1** |
 | [cpu-features](https://github.com/arthenica/cpu_features) | **v0.7.0** | **v0.7.0** | **v0.7.0** |
 | [dav1d](https://github.com/arthenica/dav1d) | **1.0.0** | **1.0.0** | **1.0.0** |
