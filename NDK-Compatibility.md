@@ -4,6 +4,8 @@ The following table shows each `FFmpegKit` release and which NDK release is used
 
 |  FFmpegKit | Android NDK |           Host            |
 | :----: | :----: |:-------------------------:|
+| [6.0](https://github.com/arthenica/ffmpeg-kit/releases/tag/v6.0) | r22b<br/>r23c<br/>r24<br/>r25b | Mac M1 |
+| [6.0.LTS](https://github.com/arthenica/ffmpeg-kit/releases/tag/v6.0.LTS) | r22b<br/>r23c | Mac M1 |
 | [5.1](https://github.com/arthenica/ffmpeg-kit/releases/tag/v5.1) | r22b<br/>r23c<br/>r24<br/>r25b | Linux 64-bit (x86)<br>Mac |
 | [5.1.LTS](https://github.com/arthenica/ffmpeg-kit/releases/tag/v5.1.LTS) | r22b<br/>r23c | Linux 64-bit (x86)<br>Mac |
 | [4.5.1](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5.1) | r22b<br/>r23b | Linux 64-bit (x86)<br>Mac |
