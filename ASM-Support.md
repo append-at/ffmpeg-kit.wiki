@@ -5,6 +5,7 @@ Below you can see the libraries and architectures that do not support asm. Other
 ### Android
 - `gmp`: Enabling assembly produces `cannot locate symbol "__gmp_binvert_limb_table"` error when library is loaded.
 - `gnutls`, `libass`, `xvidcore`, `x264`: Enabling asm for `x86` ABI causes text relocation errors in `libavfilter.so`, `libavformat.so` and `libavcodec.so`.
+- `libass`: Library does not support ASM on arm CPUs.
 - `libtheora`: asm is disabled on LTS releases. Enabling asm causes random crashes on pre API 21 devices.
 - `libwebp`: This library dropped support for `arm-v7a` architecture (armeabi-v7a without NEON) with release 1.0.2. Therefore, asm is disabled for `arm-v7a` architecture.
 - `openh264` is built without `-DHAVE_NEON` flag on `arm-v7a-neon` architecture. `-DHAVE_NEON` flag causes undefined symbol errors for `WelsCopy8x8_neon`.
@@ -16,6 +17,7 @@ Below you can see the libraries and architectures that do not support asm. Other
 
     `The CodingKeys(stringValue: "SupportedPlatform", intValue: nil) is empty in library -x86_64.`
 
+- `libass`: Library does not support ASM on arm CPUs.
 - `libjpeg-turbo`: Build fails on `i386` architecture with `error: symbol '.no_avx2' undefined` error.
 - `wavpack`: Build fails on all `arm` architectures when asm is enabled.
 - `xvidcore`: Build fails for `i386` architecture when asm is enabled. `ffmpeg` crashes when asm is enabled on `x86-64` architecture.
