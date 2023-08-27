@@ -2,7 +2,7 @@
    `FFmpegKit` package names given in the project [README](https://github.com/arthenica/ffmpeg-kit).
 
     ```ruby
-    pod 'ffmpeg-kit-macos-full', '~> 5.1'
+    pod 'ffmpeg-kit-macos-full', '~> 6.0'
     ```
 
 2. Execute synchronous `FFmpeg` commands.
