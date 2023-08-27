@@ -46,6 +46,6 @@ using instructions below.
 
 <sup>1</sup> - Required by `Main` releases
 
-<sup>2</sup> - Required when `rubberband` is enabled
+<sup>2</sup> - Required when `rubberband` or `tesseract` is enabled
 
 <img src="https://github.com/arthenica/ffmpeg-kit/blob/development/docs/assets/tvos-framework/system.png" width="402">
