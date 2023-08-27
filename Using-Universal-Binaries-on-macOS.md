@@ -48,6 +48,6 @@ Current releases of `FFmpegKit` do not publish universal binaries. `v4.5.LTS` wa
 
 <sup>1</sup> - Required by `full` and `full-gpl` packages
 
-<sup>2</sup> - Required when `rubberband` or `tesseract` is enabled
+<sup>2</sup> - Required when `rubberband` is enabled
 
 <img src="https://github.com/tanersener/ffmpeg-kit/blob/development/docs/assets/macos-framework/system.png" width="362">
