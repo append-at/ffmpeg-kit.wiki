@@ -13,12 +13,12 @@ cmake gcc gperf texinfo yasm bison autogen wget gettext meson ninja ragel gtk-do
 - **cmake** > 3.9 required by libwebp and x265
 - **gcc** required by freetype and fribidi
 - **gperf** required by fontconfig
+- **gtk-doc** required by gnutls
+- **libtasn1** required by gnutls
 - **meson** > 0.56, **ninja** for dav1d
 - **ragel** required by harfbuzz
 - **texinfo** required by gmp on some platforms
 - **yasm** required for libvpx and x265 on some platforms
-- **gtk-doc** required by gnutls
-- **libtasn1** required by gnutls
 
 **3.** tvOS builds require these additional packages.
 - **Xcode 8.0** or later
