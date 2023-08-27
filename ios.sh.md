@@ -97,4 +97,5 @@ Advanced options:
   --redownload-LIBRARY		download LIBRARY even if it is detected as already downloaded [no]
   --rebuild-LIBRARY		build LIBRARY even if it is detected as already built [no]
   --no-framework		do not build framework bundles and universal libraries [no]
+  --no-bitcode			do not enable bitcode in bundles [no]
 ```
