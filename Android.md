@@ -8,7 +8,7 @@
     }
 
     dependencies {
-        implementation 'com.arthenica:ffmpeg-kit-full:6.0'
+        implementation 'com.arthenica:ffmpeg-kit-full:6.0-1'
     }
     ```
 
