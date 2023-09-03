@@ -16,6 +16,7 @@ All notable changes to this project will be documented in this file.
 [#596](https://github.com/arthenica/ffmpeg-kit/issues/596),
 [#600](https://github.com/arthenica/ffmpeg-kit/issues/600), 
 [#604](https://github.com/arthenica/ffmpeg-kit/issues/604) and [#614](https://github.com/arthenica/ffmpeg-kit/issues/614)
+- Patched on 03-09-2023 fixing [#804](https://github.com/arthenica/ffmpeg-kit/issues/804) and [#809](https://github.com/arthenica/ffmpeg-kit/issues/809)
 
 ## [v5.1](https://github.com/arthenica/ffmpeg-kit/releases/tag/v5.1) - 29-09-2022
 - Includes `FFmpeg v5.1.2`
