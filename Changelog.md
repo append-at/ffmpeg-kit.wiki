@@ -26,6 +26,7 @@ All notable changes to this project will be documented in this file.
 - Uses the new versions of `cpu_features`, `dav1d`, `expat`, `fontconfig`, `freetype`, `fribidi`, `giflib`, `gmp`, `gnutls`, `harfbuzz`, `libjpeg-turbo`, `kvazaar`, `leptonica`, `libaom`, `libass`, `libiconv`, `libilbc`, `libpng`, `libsndfile`, `libvidstab`, `libvpx`, `libwebp`, `libxml2`, `openssl`, `opus`, `srt`, `tesseract`, `x264` and `zimg`
 - Fixes issues [#593](https://github.com/arthenica/ffmpeg-kit/issues/593),
 [#596](https://github.com/arthenica/ffmpeg-kit/issues/596),
+[#599](https://github.com/arthenica/ffmpeg-kit/issues/599),
 [#600](https://github.com/arthenica/ffmpeg-kit/issues/600), 
 [#604](https://github.com/arthenica/ffmpeg-kit/issues/604) and [#614](https://github.com/arthenica/ffmpeg-kit/issues/614)
 - Patched on 03-09-2023 fixing [#804](https://github.com/arthenica/ffmpeg-kit/issues/804) and [#809](https://github.com/arthenica/ffmpeg-kit/issues/809)
