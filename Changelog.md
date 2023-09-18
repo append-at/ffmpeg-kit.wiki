@@ -2,6 +2,14 @@ All notable changes to this project will be documented in this file.
 
 ## [development](https://github.com/arthenica/ffmpeg-kit/tree/development)
 
+## [FFmpegKit React Native v6.0.2](https://github.com/arthenica/ffmpeg-kit/releases/tag/react.native.v6.0.2) - 19-09-2023
+- Bug fix release based on native `v6.0`
+- Fixes [#825](https://github.com/arthenica/ffmpeg-kit/issues/825)
+
+## [FFmpegKit Flutter v6.0.3](https://github.com/arthenica/ffmpeg-kit/releases/tag/flutter.v6.0.3) - 19-09-2023
+- Bug fix release based on native `v6.0`
+- Fixes [#825](https://github.com/arthenica/ffmpeg-kit/issues/825)
+
 ## [FFmpegKit React Native v6.0.1](https://github.com/arthenica/ffmpeg-kit/releases/tag/react.native.v6.0.1) - 03-09-2023
 - Bug fix release based on native `v6.0`
 - Fixes [#804](https://github.com/arthenica/ffmpeg-kit/issues/804) and [#809](https://github.com/arthenica/ffmpeg-kit/issues/809)
