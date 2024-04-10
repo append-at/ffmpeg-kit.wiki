@@ -59,4 +59,10 @@ If you use the caret syntax to define the LTS version in `pubspec.yaml` e.g. `ff
 [udp @ 0x5d0b3962] 'circular_buffer_size' option was set but it is not supported on this build (pthread support is required)
 ```
 
-Unfortunately, there is no workaround for that. The only alternative is to use `tcp` by providing an extra flag e.g. `-rtsp_transport tcp`. 
+Unfortunately, there is no workaround for that. The only alternative is to use `tcp` by providing an extra flag e.g. `-rtsp_transport tcp`.
+
+#### 9. drawtext not found
+
+`drawtext` filter depends on `freetype` by default. It also requires `fontconfig` to use fonts. If you're using an `ffmpeg-kit` package that doesn't include those libraries then your commands will fail with the following error.
+
+`No such filter: 'drawtext'`
