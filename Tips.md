@@ -61,8 +61,18 @@ If you use the caret syntax to define the LTS version in `pubspec.yaml` e.g. `ff
 
 Unfortunately, there is no workaround for that. The only alternative is to use `tcp` by providing an extra flag e.g. `-rtsp_transport tcp`.
 
-#### 9. drawtext not found
+#### 9. drawtext Not Found
 
 `drawtext` filter depends on `freetype` by default. It also requires `fontconfig` to use fonts. If you're using an `ffmpeg-kit` package that doesn't include those libraries then your commands will fail with the following error.
 
 `No such filter: 'drawtext'`
+
+#### 10. Minimum Deployment Target in Podfile
+
+On Apple platforms, when an application uses a lower deployment target than the one needed by `ffmpeg-kit`, the build may fail printing the following error.
+
+`Specs satisfying the ffmpeg_kit_... dependency were found, but they required a higher minimum deployment target.`
+
+To fix this error, first find the minimum sdk target required for your `ffmpeg-kit` release from [Xcode Compatibility](https://github.com/arthenica/ffmpeg-kit/wiki/Xcode-Compatibility) page. Then update your [Podfile](https://github.com/arthenica/ffmpeg-kit-test/blob/ios.v6.0/ios/test-app-cocoapods/Podfile) file with the value listed there. That should resolve the issue.
+
+`platform :ios, '12.1'`
