@@ -56,6 +56,7 @@
   -  [[Building]]
      -  [[Source]]
      -  [[Libraries]]
+     -  [[Host Support|Host-Support]]
      -  [[Logs]]
      -  [[Decreasing Binary Size|How-to-Decrease-Binary-Size]]
      -  [[Reconf Option]]
