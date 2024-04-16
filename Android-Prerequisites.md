@@ -25,7 +25,9 @@ cmake gcc gperf texinfo yasm bison autogen wget autopoint meson ninja ragel grof
 - **Android SDK Build Tools**
 - **Android NDK r22b** or later with LLDB and CMake as shown in [Android NDK Guide](https://developer.android.com/ndk/guides) (See [#292](https://github.com/arthenica/ffmpeg-kit/issues/292) if you want to use NDK r23b or later)
 
-  `ANDROID_SDK_ROOT` and `ANDROID_NDK_ROOT` must be set to point to their exact locations. Below, you can see their default locations on macOS.
+**4.** Set `ANDROID_SDK_ROOT` and `ANDROID_NDK_ROOT` environment variables to point to their exact locations.
+
+&ensp;&ensp;Below, you can see the default paths used by `Android Studio` on macOS.
 
   ```
   taner@localhost> echo $ANDROID_SDK_ROOT
