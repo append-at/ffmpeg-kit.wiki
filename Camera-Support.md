@@ -22,9 +22,9 @@ Built-in camera and microphone can be accessed using `AVFoundation` input device
 
 - Before capturing a device, first you need to define and provide the following keys in your application's `Info.plist` file
 
-  `Privacy - Camera Usage Description`
+  `Privacy - Camera Usage Description (NSCameraUsageDescription)`
 
-  `Privacy - Microphone Usage Description`
+  `Privacy - Microphone Usage Description (NSMicrophoneUsageDescription)`
 
 - List available input devices by running this
 
