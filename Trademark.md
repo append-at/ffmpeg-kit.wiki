@@ -1,4 +1,4 @@
-Trademarks used in the `FFmpegKit` documentation:
+Trademarks used in the `FFmpegKit`<sup>1</sup> documentation:
 
 - `Apple`, `macOS` and `tvOS` are registered trademarks of Apple Inc.
 - `Android` is a trademark of Google LLC
@@ -8,3 +8,7 @@ Trademarks used in the `FFmpegKit` documentation:
 - `Ubuntu` is a registered trademark of Canonical Ltd.
 - `Unicode` and the Unicode Logo are registered trademarks of Unicode, Inc. in the U.S. and other countries.
 - `UNIX` is a registered trademark of The Open Group
+
+<br><br>
+<sup>1</sup>`FFmpegKit` is an independent project and not affiliated with the `FFmpeg` trademark holder.
+
