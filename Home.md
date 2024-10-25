@@ -7,4 +7,4 @@ It includes scripts to build `FFmpeg` native libraries, a wrapper library to run
 <img src="https://github.com/arthenica/ffmpeg-kit/blob/main/docs/assets/ffmpeg-kit-icon-v9.png" width="360">
 
 <br><br>
-<sup>1</sup> `FFmpeg` is a trademark of `Fabrice Bellard`. `FFmpegKit` is an independent project and not affiliated with the `FFmpeg` trademark holder.
+<sup>1</sup> `FFmpeg` is a trademark of [Fabrice Bellard](http://www.bellard.org/). `FFmpegKit` is an independent project and not affiliated with the `FFmpeg` trademark holder.
