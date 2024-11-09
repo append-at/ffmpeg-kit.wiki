@@ -14,6 +14,7 @@
      -  [[LTS Releases|LTS-Releases]]
      -  [[Pipe Support|Pipe-Support]]
      -  [[Camera Support|Camera-Support]]
+     -  [[Concurrency and Logs|Concurrency-and-Logs-in-Native-APIs]]
      -  [[Tips|Tips]]
      -  [[GPL Licensed Filters|GPL-Licensed-Filters]]
      -  [[Unity|Using-FFmpegKit-in-Unity]]
