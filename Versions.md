@@ -49,7 +49,7 @@ Remember that some external libraries are not distributed in `FFmpegKit` binary 
 | [libxml2](https://github.com/arthenica/libxml2) |  **v2.11.4**  |  **v2.11.4**  |  **v2.11.4**  |
 | [nettle](https://github.com/arthenica/nettle) |    v3.8.1     |    v3.8.1     |    v3.8.1     |
 | [opencore-amr](https://github.com/arthenica/opencore-amr) |    v0.1.6     |    v0.1.6     |    v0.1.6     |
-| [openh264](https://github.com/arthenica/openh264) |    v2.3.1     |    v2.3.1     |    v2.3.1     |
+| [openh264](https://github.com/arthenica/openh264) |    -     |    v2.3.1     |    v2.3.1     |
 | [openssl](https://github.com/arthenica/openssl) |       -       |  **v3.1.1**   |  **v3.1.1**   |
 | [opus](https://github.com/arthenica/opus) |   **v1.4**    |   **v1.4**    |   **v1.4**    |
 | [rubberband](https://github.com/arthenica/rubberband) |       -       |    v1.8.2     |    v1.8.2     |
