@@ -35,7 +35,7 @@ The following table shows the versions of the libraries included in `v5.1` relea
 | [libxml2](https://github.com/arthenica/libxml2) | **v2.10.1** |
 | [nettle](https://github.com/arthenica/nettle) | **v3.8.1** |
 | [opencore-amr](https://github.com/arthenica/opencore-amr) | **v0.1.6** |
-| [openh264](https://github.com/arthenica/openh264) | **v2.3.1** |
+| [openh264](https://github.com/arthenica/openh264) | - |
 | [openssl](https://github.com/arthenica/openssl) | - |
 | [opus](https://github.com/arthenica/opus) | v1.3.1 |
 | [rubberband](https://github.com/arthenica/rubberband) | - |
