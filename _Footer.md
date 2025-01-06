@@ -1,1 +1,1 @@
-Copyright (c) 2021-2024 FFmpegKit
+Copyright (c) 2021-2025 FFmpegKit
